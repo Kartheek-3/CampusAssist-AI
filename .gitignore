@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Downloaded model weights & local embedding caches
+.cache/
+models/
+data/.cache/
+*.npy
+*.npz
+*.pkl
+*.joblib
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Temporary logs
+*.log

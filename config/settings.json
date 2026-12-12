@@ -1,0 +1,125 @@
+{
+  "project": {
+    "name": "CampusAssist AI",
+    "subtitle": "Intelligent College Helpdesk Assistant",
+    "institution_name": "Horizon Institute of Technology (Fictional Demo College)",
+    "institution_disclaimer": "All institutional facts, dates, fees, and contacts in the demonstration knowledge base belong to a fictional demonstration college unless explicitly marked as verified.",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "knowledge_base": "data/knowledge_base.json",
+    "kb_extension_example": "data/sample_kb_extension.json",
+    "dev_queries": "data/development_queries.csv",
+    "test_queries": "data/test_queries.csv",
+    "cache_dir": "data/.cache",
+    "results_dir": "results",
+    "figures_dir": "results/figures"
+  },
+  "knowledge_base": {
+    "mandatory_categories": [
+      "Admissions",
+      "Academics",
+      "Placements",
+      "Scholarships",
+      "Examinations",
+      "Campus Facilities"
+    ],
+    "allowed_categories": [
+      "Admissions",
+      "Academics",
+      "Placements",
+      "Scholarships",
+      "Examinations",
+      "Campus Facilities",
+      "Library Services",
+      "Hostel and Transportation",
+      "Student Support",
+      "Administrative Services"
+    ],
+    "required_fields": [
+      "faq_id",
+      "question",
+      "answer",
+      "category",
+      "alternative_questions",
+      "tags",
+      "source_reference",
+      "verification_status"
+    ],
+    "allowed_verification_statuses": [
+      "fictional_demo",
+      "verified_official",
+      "needs_review"
+    ]
+  },
+  "preprocessing": {
+    "lowercase": true,
+    "unicode_normalization": "NFKC",
+    "remove_stopwords": true,
+    "preserve_negations": true,
+    "expand_abbreviations": true,
+    "enable_spell_correction": true,
+    "spell_max_edit_distance": 2,
+    "spell_min_token_length": 4,
+    "spell_similarity_threshold": 0.8
+  },
+  "retrieval": {
+    "default_strategy": "hybrid",
+    "top_k": 3,
+    "tfidf": {
+      "word_ngram_range": [
+        1,
+        2
+      ],
+      "char_ngram_range": [
+        3,
+        5
+      ],
+      "word_weight": 0.65,
+      "char_weight": 0.35,
+      "sublinear_tf": true,
+      "max_features_word": 10000,
+      "max_features_char": 15000
+    },
+    "semantic": {
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "batch_size": 32,
+      "normalize_embeddings": true,
+      "device": "cpu"
+    },
+    "hybrid": {
+      "lexical_weight": 0.3,
+      "semantic_weight": 0.7,
+      "normalization": "clipped_identity"
+    }
+  },
+  "confidence": {
+    "max_query_length": 500,
+    "min_query_length": 2,
+    "fallback_message": "I couldn't find a reliable answer to your question in the college knowledge base. Please rephrase your question or contact the relevant college department.",
+    "clarification_message": "Your question matches multiple topics closely. Please choose the closest question below or add a bit more detail:",
+    "invalid_input_messages": {
+      "empty": "Please enter a non-empty question related to college services.",
+      "too_short": "Your question is too short to understand. Please provide a few more words.",
+      "too_long": "Your question exceeds the 500-character limit. Please shorten it and ask one question at a time.",
+      "unsafe": "Your input contains unsupported markup or control characters. Please enter a plain-text college question."
+    },
+    "thresholds_by_strategy": {
+      "tfidf": {
+        "confident_min_score": 0.42,
+        "ambiguous_min_score": 0.34,
+        "min_margin": 0.02
+      },
+      "semantic": {
+        "confident_min_score": 0.5,
+        "ambiguous_min_score": 0.42,
+        "min_margin": 0.02
+      },
+      "hybrid": {
+        "confident_min_score": 0.54,
+        "ambiguous_min_score": 0.46,
+        "min_margin": 0.05
+      }
+    }
+  }
+}

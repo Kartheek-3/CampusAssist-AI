@@ -1,0 +1,2250 @@
+{
+  "metadata": {
+    "institution": "Horizon Institute of Technology (Fictional Demo College)",
+    "disclaimer": "All policies, dates, statistics, fees, and contact points in this file belong to a fictional demonstration college created for the VIDHYA 2026-2027 technical assignment.",
+    "version": "1.0.0",
+    "last_updated": "2026-12-12"
+  },
+  "faqs": [
+    {
+      "faq_id": "ADM-001",
+      "question": "How can I apply for undergraduate B.Tech admission?",
+      "answer": "At Horizon Institute of Technology (Fictional Demo College), undergraduate B.Tech applications are submitted online through the Admissions Portal. Applicants register with an email ID, upload Class 10 and 12 marksheets plus entrance exam scorecards, pay the application fee, and download the acknowledgement slip before the stated intake deadline.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "What is the B.Tech admission application process?",
+        "How do I get admitted to B.Tech?",
+        "Steps to apply for undergraduate admission"
+      ],
+      "tags": ["admission", "apply", "btech", "application", "process"],
+      "source_reference": "HIT Demo Admissions Brochure §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-002",
+      "question": "What are the eligibility criteria for B.Tech admission?",
+      "answer": "Candidates seeking B.Tech admission must have passed Class 12 (or equivalent) with Physics, Chemistry, and Mathematics, securing at least 55% aggregate marks (50% for reserved categories under demo policy) along with a valid state or national engineering entrance test score.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "Minimum marks required for B.Tech admission",
+        "Who is eligible for undergraduate engineering admission?",
+        "B.Tech eligibility rules and PCM requirement"
+      ],
+      "tags": ["eligibility", "btech", "pcm", "marks", "admission"],
+      "source_reference": "HIT Demo Admissions Brochure §1.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-003",
+      "question": "Which entrance exams are accepted for B.Tech admission?",
+      "answer": "Horizon Institute of Technology accepts JEE Main scores and the State Engineering Common Entrance Test (ECET-Demo) for B.Tech admissions. Candidates applying under the institute merit quota must submit verified scorecards during counselling.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "Do you accept JEE Main for B.Tech?",
+        "What entrance tests are valid for admission?",
+        "Is an entrance exam mandatory for engineering admission?"
+      ],
+      "tags": ["entrance", "jee", "ecet", "admission", "exam"],
+      "source_reference": "HIT Demo Admissions Brochure §1.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-004",
+      "question": "What documents are required during admission counselling?",
+      "answer": "Students attending admission counselling must bring original and two photocopy sets of Class 10 and Class 12 marksheets, transfer certificate (TC), migration certificate (if applicable), entrance rank card, government photo ID, passport-size photographs, and category/income certificates if claiming reservation or fee concession.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "Checklist of documents needed for admission verification",
+        "Which certificates should I bring for counselling?",
+        "Required docs for college admission"
+      ],
+      "tags": ["documents", "counselling", "verification", "certificates", "tc"],
+      "source_reference": "HIT Demo Admissions Brochure §1.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-005",
+      "question": "How does lateral entry admission into second-year B.Tech work?",
+      "answer": "Diploma holders in relevant engineering branches with at least 55% aggregate marks may apply for lateral entry directly into the third semester (second year) of B.Tech through the Lateral Entry Entrance Test counselling window.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "Can diploma students join directly in 2nd year B.Tech?",
+        "Lateral entry eligibility and process",
+        "Direct second year engineering admission for diploma holders"
+      ],
+      "tags": ["lateral entry", "diploma", "second year", "btech", "admission"],
+      "source_reference": "HIT Demo Admissions Brochure §1.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-006",
+      "question": "What is the admission process for postgraduate M.Tech programs?",
+      "answer": "M.Tech applicants must hold a recognized B.Tech/B.E. degree in a relevant discipline with at least 60% marks (or 6.5 CGPA). Admissions prioritize valid GATE scores, followed by an institute-level technical screening test for non-GATE seats.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "How to apply for M.Tech admission?",
+        "Is GATE required for M.Tech?",
+        "Postgraduate engineering admission eligibility"
+      ],
+      "tags": ["mtech", "postgraduate", "gate", "admission", "pg"],
+      "source_reference": "HIT Demo Admissions Brochure §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-007",
+      "question": "What is the tuition fee structure for B.Tech programs?",
+      "answer": "In the fictional demo fee schedule, annual B.Tech tuition is INR 1,15,000 per academic year, plus a one-time refundable caution deposit of INR 10,000 at enrolment. Hostel, mess, and bus charges are billed separately based on opted facilities.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "How much is the B.Tech annual fee?",
+        "What is the tuition cost for engineering courses?",
+        "Fee details and caution deposit for new B.Tech students"
+      ],
+      "tags": ["fees", "tuition", "btech", "caution deposit", "cost"],
+      "source_reference": "HIT Demo Fee Circular §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-008",
+      "question": "Can admission fees be paid in semester installments?",
+      "answer": "Yes, after paying the initial seat-confirmation deposit at admission, continuing students may pay tuition semester-wise before each semester registration deadline via the ERP Student Portal using UPI, net banking, or demand draft.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "Is installment fee payment allowed?",
+        "Can I pay college fees per semester instead of annually?",
+        "Modes and installments for tuition fee payment"
+      ],
+      "tags": ["fees", "installment", "semester", "payment", "erp"],
+      "source_reference": "HIT Demo Fee Circular §1.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-009",
+      "question": "What is the admission cancellation and fee refund policy?",
+      "answer": "Students withdrawing before the commencement of classes receive a refund of tuition fees after a flat administrative processing deduction of INR 1,000. Withdrawals within 15 days after classes start follow the pro-rata demo refund table, and the caution deposit is fully refunded upon no-dues clearance.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "How do I cancel my admission and get a refund?",
+        "Will my fees be refunded if I withdraw?",
+        "Refund rules for admission withdrawal"
+      ],
+      "tags": ["refund", "withdrawal", "cancellation", "admission", "fees"],
+      "source_reference": "HIT Demo Fee Circular §1.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-010",
+      "question": "When does the admission application window typically open and close?",
+      "answer": "Under the demo academic calendar, online admission registration opens in April and closes in late June, with seat allotment rounds conducted in July prior to August orientation.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "What are the admission dates and deadlines?",
+        "When does B.Tech registration start?",
+        "Last date to submit admission form"
+      ],
+      "tags": ["dates", "deadline", "schedule", "admission", "registration"],
+      "source_reference": "HIT Demo Admissions Brochure §1.6",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-011",
+      "question": "Which undergraduate engineering branches are offered at the college?",
+      "answer": "Horizon Institute of Technology offers B.Tech degrees in Computer Science and Engineering (CSE), CSE (Data Science), CSE (Artificial Intelligence), Electronics and Communication Engineering (ECE), Mechanical Engineering (ME), and Civil Engineering (CE).",
+      "category": "Admissions",
+      "alternative_questions": [
+        "What B.Tech specializations and departments are available?",
+        "List of engineering courses offered",
+        "Does the college offer AI and Data Science B.Tech?"
+      ],
+      "tags": ["branches", "courses", "specializations", "cse", "ece"],
+      "source_reference": "HIT Demo Admissions Brochure §1.7",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-012",
+      "question": "Are seats reserved for different categories during admission?",
+      "answer": "Yes, seat allotment reserves seats across state-mandated social categories, economically weaker sections (EWS), and persons with benchmark disabilities (PwD) in accordance with the demo seat matrix published each intake cycle.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "What is the reservation and quota policy?",
+        "Are there EWS or PwD seats available?",
+        "Category quota rules in admissions"
+      ],
+      "tags": ["reservation", "quota", "ews", "pwd", "seats"],
+      "source_reference": "HIT Demo Admissions Brochure §1.8",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-013",
+      "question": "How can international or NRI students apply for admission?",
+      "answer": "International and NRI applicants apply through the International Admissions Desk on the portal by submitting equivalence certificates, passport copies, academic transcripts, and English proficiency proof where medium of instruction was not English.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "Admission procedure for NRI and foreign nationals",
+        "Can international students join B.Tech here?",
+        "Foreign student eligibility and application"
+      ],
+      "tags": ["international", "nri", "foreign", "admission", "equivalence"],
+      "source_reference": "HIT Demo Admissions Brochure §2.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-014",
+      "question": "How do I track my admission application status?",
+      "answer": "Log in to the Admissions Portal using your registered email and application ID to view real-time status stages: Submitted, Document Verification Pending, Shortlisted, or Seat Allotted.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "Where can I check if my admission form is approved?",
+        "Track application verification progress",
+        "Check seat allotment status online"
+      ],
+      "tags": ["status", "track", "application", "portal", "allotment"],
+      "source_reference": "HIT Demo Admissions Brochure §1.9",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-015",
+      "question": "Is there an application fee waiver for economically disadvantaged applicants?",
+      "answer": "Applicants holding a valid below-poverty-line (BPL) or verified EWS income certificate may request an application fee waiver by uploading the certificate at the payment step for Admissions Office approval.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "Can I get the admission form fee waived?",
+        "Fee concession for admission application form",
+        "Application fee exemption for EWS or BPL students"
+      ],
+      "tags": ["waiver", "application fee", "ews", "bpl", "admission"],
+      "source_reference": "HIT Demo Admissions Brochure §1.10",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-016",
+      "question": "Can I change my allotted engineering branch after admission?",
+      "answer": "Branch sliding is permitted once at the end of the first academic year based on first-year CGPA merit, zero active backlogs, and seat availability in the target department.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "How does branch change after first year work?",
+        "Can I switch from ECE to CSE in second year?",
+        "Rules for department transfer or branch sliding"
+      ],
+      "tags": ["branch change", "sliding", "cgpa", "transfer", "department"],
+      "source_reference": "HIT Demo Academic Handbook §2.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-017",
+      "question": "What happens during the first-year student orientation program?",
+      "answer": "The five-day Induction and Orientation Program introduces incoming students to department faculty, laboratory safety, library registration, ERP portal onboarding, anti-ragging pledges, and student clubs.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "When is fresher orientation held and what does it cover?",
+        "Details about induction week for new students",
+        "First year onboarding schedule"
+      ],
+      "tags": ["orientation", "induction", "freshers", "onboarding", "first year"],
+      "source_reference": "HIT Demo Admissions Brochure §3.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ADM-018",
+      "question": "How can prospective students book a campus tour before applying?",
+      "answer": "Prospective students and parents can schedule a guided weekday campus visit through the Admissions Helpdesk form at least 48 hours in advance to tour academic blocks, labs, library, and hostels.",
+      "category": "Admissions",
+      "alternative_questions": [
+        "Can I visit the campus before taking admission?",
+        "Schedule a guided college tour",
+        "Campus visit booking for applicants"
+      ],
+      "tags": ["campus tour", "visit", "admissions", "prospective", "booking"],
+      "source_reference": "HIT Demo Admissions Brochure §3.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-001",
+      "question": "What is the minimum attendance requirement to appear in semester exams?",
+      "answer": "Students must maintain at least 75% attendance in each registered course (theory and laboratory separately) to be eligible for end-semester examinations. Medical condonation of up to 10% (65% minimum) may be granted by the Dean of Academics with valid hospital documentation.",
+      "category": "Academics",
+      "alternative_questions": [
+        "How much attendance percentage is mandatory?",
+        "What happens if my attendance is below 75%?",
+        "Medical condonation rules for low attendance"
+      ],
+      "tags": ["attendance", "75%", "condonation", "eligibility", "academics"],
+      "source_reference": "HIT Demo Academic Handbook §4.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-002",
+      "question": "How are SGPA and CGPA calculated?",
+      "answer": "SGPA is the credit-weighted average of grade points earned in a single semester, while CGPA is the cumulative credit-weighted average across all completed semesters on a 10-point grading scale (O=10, A+=9, A=8, B+=7, B=6, C=5, P=4, F=0).",
+      "category": "Academics",
+      "alternative_questions": [
+        "Explain the 10-point grading system and CGPA formula",
+        "How is semester GPA computed?",
+        "Difference between SGPA and CGPA"
+      ],
+      "tags": ["cgpa", "sgpa", "grading", "credits", "formula"],
+      "source_reference": "HIT Demo Academic Handbook §5.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-003",
+      "question": "How many credits are required to earn a B.Tech degree?",
+      "answer": "The four-year B.Tech curriculum requires completing 160 academic credits across core courses, basic sciences, engineering electives, open electives, laboratory work, industrial internship, and the final-year capstone project.",
+      "category": "Academics",
+      "alternative_questions": [
+        "Total credit requirement for B.Tech graduation",
+        "Credit structure of the 8-semester B.Tech program",
+        "How many credits do I need to graduate?"
+      ],
+      "tags": ["credits", "btech", "curriculum", "graduation", "degree"],
+      "source_reference": "HIT Demo Academic Handbook §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-004",
+      "question": "Can students earn a Minor specialization alongside their major B.Tech degree?",
+      "answer": "Yes, students with a CGPA of 7.5 or higher and zero backlogs after Semester 3 can opt for an 18-credit Minor specialization in areas such as Data Science, Embedded Systems, or Cybersecurity by completing designated additional courses.",
+      "category": "Academics",
+      "alternative_questions": [
+        "How do I register for a Minor degree?",
+        "Eligibility for Minor specialization in B.Tech",
+        "Are B.Tech Honours or Minor tracks available?"
+      ],
+      "tags": ["minor", "specialization", "honours", "credits", "elective"],
+      "source_reference": "HIT Demo Academic Handbook §2.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-005",
+      "question": "How does semester course registration work on the ERP portal?",
+      "answer": "Before each semester begins, students log in to the ERP Student Portal during the one-week registration window, select mandatory core subjects and open/program electives, obtain faculty advisor approval, and lock their timetable.",
+      "category": "Academics",
+      "alternative_questions": [
+        "When and how do I choose electives for the new semester?",
+        "Course registration steps on ERP",
+        "How to add or drop a subject during registration?"
+      ],
+      "tags": ["course registration", "electives", "erp", "semester", "add drop"],
+      "source_reference": "HIT Demo Academic Handbook §3.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-006",
+      "question": "Where can I download the official syllabus and course curriculum?",
+      "answer": "Approved semester-wise syllabi, credit matrices, and course outcomes for every department are published as PDF documents under the Academics -> Curriculum section on the college website and ERP Resources tab.",
+      "category": "Academics",
+      "alternative_questions": [
+        "Where do I find my B.Tech subject syllabus?",
+        "Download course curriculum PDF",
+        "How to check topics covered in each semester?"
+      ],
+      "tags": ["syllabus", "curriculum", "pdf", "subjects", "academics"],
+      "source_reference": "HIT Demo Academic Handbook §2.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-007",
+      "question": "Are MOOCs like NPTEL or SWAYAM accepted for academic credit transfer?",
+      "answer": "Yes, students may transfer up to 12 open-elective credits through approved NPTEL/SWAYAM proctored certification courses, provided the Head of Department grants prior approval before course enrolment.",
+      "category": "Academics",
+      "alternative_questions": [
+        "Can I replace an elective with an NPTEL course?",
+        "SWAYAM MOOC credit transfer rules",
+        "How many online course credits are accepted?"
+      ],
+      "tags": ["nptel", "swayam", "mooc", "credit transfer", "elective"],
+      "source_reference": "HIT Demo Academic Handbook §3.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-008",
+      "question": "How is the final-year capstone project evaluated?",
+      "answer": "The final-year project spans Semesters 7 and 8 and is evaluated across Problem Synopsis, Mid-Term Review, Implementation & Testing Demo, Project Report, and External Viva-Voce conducted by internal guides and an external examiner.",
+      "category": "Academics",
+      "alternative_questions": [
+        "What are the stages of final year project evaluation?",
+        "B.Tech major project grading criteria",
+        "How does the capstone viva work?"
+      ],
+      "tags": ["capstone", "final year project", "viva", "evaluation", "btech"],
+      "source_reference": "HIT Demo Academic Handbook §6.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-009",
+      "question": "Is a summer industrial internship mandatory for B.Tech students?",
+      "answer": "Yes, completing a minimum 6-week verified summer internship (or approved research internship) between Semester 6 and Semester 7 carries 4 academic credits and requires submitting an employer completion certificate and internship report.",
+      "category": "Academics",
+      "alternative_questions": [
+        "How many weeks of internship are required to graduate?",
+        "Are academic credits given for summer internships?",
+        "Internship report submission rules"
+      ],
+      "tags": ["internship", "credits", "summer", "mandatory", "btech"],
+      "source_reference": "HIT Demo Academic Handbook §6.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-010",
+      "question": "How can I apply for a semester academic break or temporary withdrawal?",
+      "answer": "Students facing severe medical or personal emergencies may apply for a temporary academic break (maximum two semesters) through the Head of Department and Dean of Academics with supporting documentation before mid-semester.",
+      "category": "Academics",
+      "alternative_questions": [
+        "Can I take a gap semester for medical reasons?",
+        "Academic leave or semester break procedure",
+        "Temporary withdrawal from classes"
+      ],
+      "tags": ["academic break", "gap semester", "leave", "medical", "withdrawal"],
+      "source_reference": "HIT Demo Academic Handbook §4.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-011",
+      "question": "What are the faculty office hours for academic mentoring?",
+      "answer": "Every faculty member posts two dedicated weekly mentoring hours outside their office and on the ERP timetable. Each student is also assigned a faculty advisor for regular academic progress reviews.",
+      "category": "Academics",
+      "alternative_questions": [
+        "When can I meet my professors for doubts?",
+        "Who is my faculty advisor and how do I contact them?",
+        "Faculty consultation hours"
+      ],
+      "tags": ["faculty", "office hours", "mentoring", "advisor", "doubts"],
+      "source_reference": "HIT Demo Academic Handbook §1.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-012",
+      "question": "What is the credit promotion rule from one academic year to the next?",
+      "answer": "To promote to the next academic year, students must clear at least 50% of the cumulative credits up to the current year and must not have more than 4 active backlogs across preceding semesters.",
+      "category": "Academics",
+      "alternative_questions": [
+        "How many backlogs allow promotion to next year?",
+        "Year-back or detention rules in B.Tech",
+        "Minimum credits needed to enter next academic year"
+      ],
+      "tags": ["promotion", "backlog", "year back", "credits", "rules"],
+      "source_reference": "HIT Demo Academic Handbook §5.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-013",
+      "question": "How do students apply for undergraduate research assistantships?",
+      "answer": "Students interested in assisting faculty research labs can apply at the start of each semester via the Research & Innovation Cell portal by submitting a brief statement of interest and latest transcript.",
+      "category": "Academics",
+      "alternative_questions": [
+        "Can B.Tech students work on faculty research projects?",
+        "Undergraduate research opportunities on campus",
+        "How to join a research lab?"
+      ],
+      "tags": ["research", "lab", "faculty", "assistantship", "undergraduate"],
+      "source_reference": "HIT Demo Academic Handbook §6.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-014",
+      "question": "Where can I view the official academic calendar and holiday list?",
+      "answer": "The semester academic calendar—listing class start dates, mid-term weeks, holidays, and end-semester exam periods—is published on the Academic Calendar page of the website and ERP Dashboard.",
+      "category": "Academics",
+      "alternative_questions": [
+        "When do classes start and when are college holidays?",
+        "Where is the semester calendar?",
+        "Academic schedule and vacation dates"
+      ],
+      "tags": ["academic calendar", "holidays", "schedule", "semester", "dates"],
+      "source_reference": "HIT Demo Academic Handbook §1.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-015",
+      "question": "How are classes and laboratory sessions scheduled in the timetable?",
+      "answer": "Regular academic classes run Monday through Friday from 9:00 AM to 4:45 PM, with 55-minute lecture slots and 2-hour continuous laboratory blocks. Department timetables are published on ERP before orientation.",
+      "category": "Academics",
+      "alternative_questions": [
+        "What are the daily college timings?",
+        "Where can I check my class timetable?",
+        "Are there classes on Saturdays?"
+      ],
+      "tags": ["timetable", "timings", "classes", "schedule", "labs"],
+      "source_reference": "HIT Demo Academic Handbook §1.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-016",
+      "question": "What is the student-to-faculty ratio and typical class size?",
+      "answer": "Under the demo institutional profile, lecture sections typically hold 60 students, while laboratory batches are split into 20–30 students with one faculty member and one lab instructor.",
+      "category": "Academics",
+      "alternative_questions": [
+        "How many students are in one B.Tech classroom?",
+        "Batch size for practical labs",
+        "Faculty to student ratio at the institute"
+      ],
+      "tags": ["class size", "ratio", "faculty", "batch", "labs"],
+      "source_reference": "HIT Demo Academic Handbook §1.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-017",
+      "question": "What is the college policy on academic integrity and plagiarism?",
+      "answer": "All assignments, lab code, and capstone reports must represent original student work with proper citations. Plagiarism above the 15% similarity limit or code copying triggers disciplinary review and zero marks for that submission.",
+      "category": "Academics",
+      "alternative_questions": [
+        "Plagiarism rules for project reports and assignments",
+        "Consequences of copying in coursework",
+        "Academic honesty policy"
+      ],
+      "tags": ["plagiarism", "academic integrity", "policy", "assignments", "cheating"],
+      "source_reference": "HIT Demo Academic Handbook §7.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "ACA-018",
+      "question": "Are extra tutorial or remedial classes provided for difficult subjects?",
+      "answer": "Yes, departments schedule weekly remedial and peer-assisted tutorial sessions for first-year core subjects and high-backlog courses prior to mid-semester and end-semester examinations.",
+      "category": "Academics",
+      "alternative_questions": [
+        "Is extra help available if I struggle in a subject?",
+        "Remedial coaching for backlog students",
+        "Tutorial classes outside lecture hours"
+      ],
+      "tags": ["remedial", "tutorials", "extra classes", "academics", "support"],
+      "source_reference": "HIT Demo Academic Handbook §4.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-001",
+      "question": "Which companies recruit students during campus placements?",
+      "answer": "In the fictional demo placement records, recruiting partners include Infosys, TCS, Wipro, Cognizant, Accenture, Capgemini, Zoho, Deloitte, and regional software and core engineering organizations across IT, data analytics, and embedded systems.",
+      "category": "Placements",
+      "alternative_questions": [
+        "What companies usually visit for campus recruitment?",
+        "Top recruiters hiring from this college",
+        "List of placement companies"
+      ],
+      "tags": ["placements", "companies", "recruiters", "tcs", "infosys", "wipro"],
+      "source_reference": "HIT Demo Placement Cell Report §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-002",
+      "question": "What are the eligibility criteria to sit for campus placements?",
+      "answer": "Students registering with the Training and Placement Office (TPO) generally need at least 6.5 CGPA (or 60% equivalent), zero active backlogs at the time of registration, and 75% attendance in pre-placement training sessions; individual companies may set higher cutoffs.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Minimum CGPA required for campus placements",
+        "Can students with backlogs attend placement drives?",
+        "TPO placement registration rules"
+      ],
+      "tags": ["placements", "eligibility", "cgpa", "backlogs", "tpo"],
+      "source_reference": "HIT Demo Placement Policy §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-003",
+      "question": "When does the campus placement season begin?",
+      "answer": "Placement preparation bootcamps begin in Semester 6, and formal corporate recruitment drives for final-year students start in August (Semester 7) and continue through April (Semester 8).",
+      "category": "Placements",
+      "alternative_questions": [
+        "In which semester do placements start?",
+        "Campus recruitment timeline for final year",
+        "When do companies start visiting for hiring?"
+      ],
+      "tags": ["placement season", "timeline", "semester 7", "recruitment", "dates"],
+      "source_reference": "HIT Demo Placement Cell Report §1.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-004",
+      "question": "What training does the Training and Placement Office (TPO) provide?",
+      "answer": "The TPO runs structured modules covering quantitative aptitude, verbal reasoning, data structures and algorithms, SQL, system design fundamentals, mock technical interviews, group discussions, and resume workshops.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Does the college offer aptitude and coding preparation?",
+        "Pre-placement training and mock interviews by TPO",
+        "How does the placement cell prepare students?"
+      ],
+      "tags": ["tpo", "training", "aptitude", "mock interview", "coding"],
+      "source_reference": "HIT Demo Placement Cell Report §3.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-005",
+      "question": "What is the typical salary package range in demo placement records?",
+      "answer": "In the fictional demo placement summary, entry-level compensation packages range from INR 4.0 LPA to INR 12.5 LPA, with an illustrative median around INR 5.8 LPA depending on role and company tier.",
+      "category": "Placements",
+      "alternative_questions": [
+        "What is the average and highest placement package?",
+        "Typical salary offered during campus hiring",
+        "CTC range for graduating students"
+      ],
+      "tags": ["salary", "package", "ctc", "lpa", "placements"],
+      "source_reference": "HIT Demo Placement Cell Report §1.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-006",
+      "question": "Can a student hold multiple job offers under the placement policy?",
+      "answer": "Under the demo One-Student-One-Offer baseline policy, once a student accepts a regular job offer, they remain eligible for at most one 'Dream' tier upgrade offer paying at least 1.5x their existing package.",
+      "category": "Placements",
+      "alternative_questions": [
+        "What is the Dream offer policy in placements?",
+        "Can I sit for another company if I already got placed?",
+        "Rules for holding two placement offers"
+      ],
+      "tags": ["multiple offers", "dream offer", "placement policy", "tpo"],
+      "source_reference": "HIT Demo Placement Policy §2.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-007",
+      "question": "How does the placement cell support internships and Pre-Placement Offers (PPOs)?",
+      "answer": "The TPO coordinates 2-month summer and 6-month final-semester internship drives with partner firms, and students who convert internships into Pre-Placement Offers (PPOs) are recognized in the placement register.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Does the college help find paid internships?",
+        "How do Pre-Placement Offers work?",
+        "Campus internship recruitment process"
+      ],
+      "tags": ["internship", "ppo", "pre-placement offer", "tpo", "summer"],
+      "source_reference": "HIT Demo Placement Cell Report §2.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-008",
+      "question": "How do students register for campus placement drives?",
+      "answer": "Eligible pre-final students activate their Placement Portal profile in June prior to Semester 7 by verifying academic records, uploading a TPO-formatted resume, and signing the placement code of conduct.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Steps to sign up for TPO placement portal",
+        "How to enroll for campus recruitment?",
+        "Placement registration procedure"
+      ],
+      "tags": ["register", "placement portal", "resume", "tpo", "signup"],
+      "source_reference": "HIT Demo Placement Policy §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-009",
+      "question": "Are non-CS/IT branches supported for core engineering placements?",
+      "answer": "Yes, alongside software roles, the TPO invites core manufacturing, automation, VLSI, telecom, and infrastructure organizations specifically for ECE, Mechanical, and Civil Engineering graduates.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Do Mechanical, Civil, and ECE students get core companies?",
+        "Core engineering placements vs IT placements",
+        "Recruitment opportunities for non-CSE branches"
+      ],
+      "tags": ["core", "ece", "mechanical", "civil", "placements"],
+      "source_reference": "HIT Demo Placement Cell Report §1.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-010",
+      "question": "Is there guidance for GATE, GRE, CAT, and higher studies?",
+      "answer": "Yes, the Higher Studies & Career Guidance Cell organizes orientation seminars, GATE subject peer groups, GRE/TOEFL preparation awareness, and guidance on obtaining Letters of Recommendation (LORs) from faculty.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Does the college support higher studies and MS abroad?",
+        "Guidance for GATE and CAT preparation",
+        "Support for students opting out of placements for Masters"
+      ],
+      "tags": ["higher studies", "gate", "gre", "cat", "lor"],
+      "source_reference": "HIT Demo Placement Cell Report §4.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-011",
+      "question": "How can I request a Letter of Recommendation (LOR) from faculty?",
+      "answer": "Students applying for graduate programs or research internships request an LOR through the Academic Support Desk at least three weeks ahead, attaching their resume, transcript, and target university list for faculty review.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Process to get faculty recommendation letters",
+        "How to obtain an LOR for MS applications?",
+        "Who issues Letters of Recommendation?"
+      ],
+      "tags": ["lor", "letter of recommendation", "faculty", "higher studies"],
+      "source_reference": "HIT Demo Placement Cell Report §4.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-012",
+      "question": "Does the college provide resume review and LinkedIn profile clinics?",
+      "answer": "Yes, the TPO and alumni mentors conduct monthly resume review clinics, ATS-formatting checks, and GitHub/LinkedIn portfolio reviews for third- and fourth-year students.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Who can check and improve my resume?",
+        "Resume building help on campus",
+        "ATS resume review sessions"
+      ],
+      "tags": ["resume", "linkedin", "review", "portfolio", "tpo"],
+      "source_reference": "HIT Demo Placement Cell Report §3.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-013",
+      "question": "What happens if a student misses a placement drive after registering?",
+      "answer": "Absenteeism in a registered company test or interview without 24-hour prior written intimation to the TPO results in one strike; two unexcused absences may pause placement portal access for the remainder of the semester.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Penalty for skipping a campus interview after applying",
+        "Can I opt out of a company drive once registered?",
+        "TPO attendance and strike rules"
+      ],
+      "tags": ["absent", "penalty", "placement policy", "interview", "tpo"],
+      "source_reference": "HIT Demo Placement Policy §3.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-014",
+      "question": "How does the Entrepreneurship Cell support student startups?",
+      "answer": "The Campus Entrepreneurship & Incubation Cell (E-Cell) offers ideation mentorship, seed prototype micro-grants, co-working desks, and pitch days connecting student founders with alumni angel mentors.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Is there an incubation center for student startups?",
+        "Support for entrepreneurship on campus",
+        "E-Cell funding and mentorship"
+      ],
+      "tags": ["startup", "incubation", "ecell", "entrepreneurship", "funding"],
+      "source_reference": "HIT Demo Innovation Cell §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-015",
+      "question": "How can students connect with alumni for career mentorship?",
+      "answer": "Students can register on the Alumni Connect Portal using their institute email to request 1-on-1 career guidance, mock interviews, and industry referrals from verified alumni mentors.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Is there an alumni network for job referrals?",
+        "How to find an alumni mentor?",
+        "Alumni interaction programs"
+      ],
+      "tags": ["alumni", "mentorship", "network", "referrals", "career"],
+      "source_reference": "HIT Demo Alumni Cell §1.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-016",
+      "question": "Are hackathons and coding contests integrated with placement preparation?",
+      "answer": "Yes, the college hosts an annual 24-hour campus hackathon and bi-weekly competitive programming contests whose top performers receive fast-track technical interview referrals from partner companies.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Do hackathons help with campus hiring?",
+        "Coding competitions organized by the placement cell",
+        "Technical contests for job preparation"
+      ],
+      "tags": ["hackathon", "coding", "competitions", "placements", "referrals"],
+      "source_reference": "HIT Demo Placement Cell Report §3.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-017",
+      "question": "What are the typical stages in a campus recruitment selection process?",
+      "answer": "Most campus recruitment drives follow four stages: Pre-Placement Talk (PPT), online aptitude and coding assessment, one or two technical interviews, and a final HR interview.",
+      "category": "Placements",
+      "alternative_questions": [
+        "How many interview rounds happen in campus placements?",
+        "Selection stages for campus hiring",
+        "What to expect during a placement drive?"
+      ],
+      "tags": ["interview rounds", "selection", "aptitude", "hr", "placements"],
+      "source_reference": "HIT Demo Placement Cell Report §2.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "PLC-018",
+      "question": "Does the placement office support off-campus job applications for recent graduates?",
+      "answer": "Yes, graduates from the immediate past batch who remain unplaced receive continued TPO job-board alerts and off-campus referral drives for up to six months after graduation.",
+      "category": "Placements",
+      "alternative_questions": [
+        "Does TPO help after graduation if someone is unplaced?",
+        "Off-campus placement assistance for graduates",
+        "Post-graduation placement support"
+      ],
+      "tags": ["off-campus", "graduates", "placement support", "tpo", "jobs"],
+      "source_reference": "HIT Demo Placement Policy §4.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-001",
+      "question": "What scholarships are available at Horizon Institute of Technology?",
+      "answer": "Horizon Institute of Technology (Fictional Demo College) offers three main scholarship tracks: Merit Tuition Scholarships for top entrance/CGPA rankers, Need-Based Financial Aid for low-income families, and facilitation for Government Post-Matric and Minority Scholarship portals.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Can I get a scholarship at this college?",
+        "Types of financial aid and scholarships offered",
+        "Overview of college scholarship programs"
+      ],
+      "tags": ["scholarship", "financial aid", "merit", "need-based", "tuition"],
+      "source_reference": "HIT Demo Scholarship Policy §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-002",
+      "question": "How do I qualify for the Academic Merit Scholarship?",
+      "answer": "Incoming students ranking in the top 5% of entrance scores or continuing students maintaining a CGPA of 9.0 or higher with zero backlogs and 80%+ attendance qualify for 25% to 50% tuition waiver under the demo Merit Scholarship scheme.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "What CGPA is needed for a merit scholarship?",
+        "Tuition fee waiver for top rankers",
+        "Merit-based scholarship eligibility rules"
+      ],
+      "tags": ["merit", "scholarship", "cgpa", "tuition waiver", "rank"],
+      "source_reference": "HIT Demo Scholarship Policy §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-003",
+      "question": "Who is eligible for Need-Based Financial Aid?",
+      "answer": "Students whose verified annual family income is below INR 3,50,000 and who maintain at least 7.0 CGPA with zero disciplinary issues may apply for Need-Based Financial Aid covering up to 50% of annual tuition.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Scholarship for low-income family students",
+        "Income limit for college financial aid",
+        "How can financially weak students get fee support?"
+      ],
+      "tags": ["need-based", "income", "financial aid", "scholarship", "fee support"],
+      "source_reference": "HIT Demo Scholarship Policy §2.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-004",
+      "question": "How do I apply for scholarships and when is the deadline?",
+      "answer": "Scholarship applications open in September each academic year on the ERP Scholarship Portal. Students upload income/merit documents, submit the digital form, and track verification by the Scholarship Committee before the October 15 deadline.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "How to submit a scholarship application form?",
+        "Scholarship application dates and procedure",
+        "Where do I apply for college financial aid?"
+      ],
+      "tags": ["apply", "scholarship", "deadline", "erp", "portal"],
+      "source_reference": "HIT Demo Scholarship Policy §3.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-005",
+      "question": "Does the college assist with Government National Scholarship Portal (NSP) applications?",
+      "answer": "Yes, the Student Welfare & Scholarship Desk verifies bonafide status, fee receipts, and institutional endorsements required for state and central National Scholarship Portal (NSP) schemes.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Help with government and NSP scholarships",
+        "Who verifies NSP scholarship forms in college?",
+        "Post-matric government scholarship endorsement"
+      ],
+      "tags": ["nsp", "government", "scholarship", "verification", "post-matric"],
+      "source_reference": "HIT Demo Scholarship Policy §3.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-006",
+      "question": "What documents are needed for a scholarship application?",
+      "answer": "Applicants typically submit an official family income certificate issued by a competent revenue authority, previous semester marksheets or entrance scorecard, bank passbook copy seeded with Aadhaar, bonafide certificate, and fee receipt.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Documents required to claim financial aid",
+        "Checklist for scholarship verification",
+        "Do I need an income certificate for scholarship?"
+      ],
+      "tags": ["documents", "income certificate", "scholarship", "bank", "verification"],
+      "source_reference": "HIT Demo Scholarship Policy §3.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-007",
+      "question": "Are scholarships renewed automatically every year?",
+      "answer": "No, scholarships must be renewed annually by maintaining the minimum required CGPA, 75% attendance, and zero backlogs; renewal verification happens at the start of the odd semester.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Conditions to keep my scholarship in 2nd and 3rd year",
+        "Does a backlog cancel my scholarship?",
+        "Annual scholarship renewal rules"
+      ],
+      "tags": ["renewal", "scholarship", "cgpa", "backlog", "conditions"],
+      "source_reference": "HIT Demo Scholarship Policy §4.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-008",
+      "question": "Are there scholarships for sports or cultural excellence?",
+      "answer": "Yes, students representing state or national level sports or cultural competitions recognized by the university sports board may apply for the Sports & Cultural Talent Tuition Concession of up to 25%.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Scholarship for national or state athletes",
+        "Fee concession for sports quota students",
+        "Cultural achievement awards and waivers"
+      ],
+      "tags": ["sports", "cultural", "scholarship", "concession", "talent"],
+      "source_reference": "HIT Demo Scholarship Policy §2.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-009",
+      "question": "Can I combine two different scholarships at the same time?",
+      "answer": "Students cannot hold two full institutional tuition waivers simultaneously, though an external government stipend or corporate scholarship for books/living expenses may complement a partial tuition waiver if permitted by the external sponsor.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Can I receive both a merit and government scholarship?",
+        "Double scholarship rules",
+        "Stacking two financial aid awards"
+      ],
+      "tags": ["combine", "multiple", "scholarship", "rules", "external"],
+      "source_reference": "HIT Demo Scholarship Policy §4.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-010",
+      "question": "Does the college provide documentation for student education loans?",
+      "answer": "Yes, the Accounts Office issues the official fee demand letter, bonafide certificate, and institute recognition letter needed by public and private banks for education loan sanction and Vidya Lakshmi portal processing.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "How to get college documents for a bank education loan?",
+        "Does the institute support Vidya Lakshmi loan applications?",
+        "Fee structure letter for student loan"
+      ],
+      "tags": ["education loan", "bank", "vidya lakshmi", "accounts", "bonafide"],
+      "source_reference": "HIT Demo Accounts Circular §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-011",
+      "question": "Are there sibling fee concessions if two siblings study at the institute?",
+      "answer": "When two real siblings are concurrently enrolled in full-time degree programs at Horizon Institute of Technology, the younger sibling receives a 15% tuition fee concession upon submitting proof of relationship.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Discount if my brother or sister also studies here",
+        "Sibling tuition waiver policy",
+        "Family fee concession rules"
+      ],
+      "tags": ["sibling", "concession", "discount", "tuition", "scholarship"],
+      "source_reference": "HIT Demo Scholarship Policy §2.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-012",
+      "question": "Are alumni-sponsored scholarships or research stipends available?",
+      "answer": "Yes, the Alumni Endowment Fund sponsors annual innovation grants and 10 need-cum-merit stipends of INR 25,000 for pre-final and final-year students working on socially impactful projects.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Alumni scholarships and project grants",
+        "Stipend for undergraduate student projects",
+        "Financial awards from alumni association"
+      ],
+      "tags": ["alumni", "endowment", "stipend", "grant", "scholarship"],
+      "source_reference": "HIT Demo Scholarship Policy §2.6",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-013",
+      "question": "How and when is the approved scholarship amount disbursed?",
+      "answer": "Institutional tuition scholarships are adjusted directly against the upcoming semester fee invoice on the ERP portal, whereas external/government scholarships are credited via Direct Benefit Transfer (DBT) to the student's bank account.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Do I get scholarship money in my bank or deducted from fees?",
+        "When is scholarship amount credited?",
+        "Disbursement mode for financial aid"
+      ],
+      "tags": ["disbursement", "dbt", "fee adjustment", "bank", "scholarship"],
+      "source_reference": "HIT Demo Scholarship Policy §3.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-014",
+      "question": "Are there special scholarships for female engineering students?",
+      "answer": "Under the demo Women in STEM Support Initiative, female B.Tech students meeting merit-cum-means criteria receive priority consideration for a 20% tuition grant and facilitation for Pragati-style technical scholarships.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Scholarships exclusively for girls in B.Tech",
+        "Women in engineering financial aid",
+        "Pragati scholarship guidance for female students"
+      ],
+      "tags": ["women", "female", "girls", "stem", "scholarship"],
+      "source_reference": "HIT Demo Scholarship Policy §2.7",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-015",
+      "question": "Are scholarships available for M.Tech postgraduate students?",
+      "answer": "GATE-qualified M.Tech students are eligible for a monthly teaching/research assistantship stipend under demo postgraduate guidelines, subject to completing 8 hours per week of academic lab support.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Do M.Tech students get a monthly stipend?",
+        "GATE scholarship for postgraduate engineering",
+        "Teaching assistantship for M.Tech"
+      ],
+      "tags": ["mtech", "stipend", "gate", "postgraduate", "assistantship"],
+      "source_reference": "HIT Demo Scholarship Policy §2.8",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-016",
+      "question": "Is there an emergency financial assistance fund for sudden family crises?",
+      "answer": "Yes, the Student Emergency Relief Fund provides short-term interest-free tuition deferment or one-time emergency grants to students experiencing sudden bereavement or severe medical hardship in the family.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Financial help during sudden family emergency",
+        "Can I defer fee payment due to medical crisis?",
+        "Emergency student relief fund"
+      ],
+      "tags": ["emergency", "relief fund", "deferment", "hardship", "financial aid"],
+      "source_reference": "HIT Demo Scholarship Policy §5.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-017",
+      "question": "Does the college offer earn-while-you-learn part-time campus jobs?",
+      "answer": "Yes, eligible students may work up to 8 hours per week as library assistants, IT helpdesk tutors, or lab peer mentors under the Campus Work-Study Program for a monthly hourly stipend.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Part-time campus jobs for students",
+        "Earn while you learn scheme on campus",
+        "Can students work in the library or labs for pay?"
+      ],
+      "tags": ["work-study", "part-time", "stipend", "campus job", "earn"],
+      "source_reference": "HIT Demo Scholarship Policy §5.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SCH-018",
+      "question": "Who should I contact if my scholarship status is pending or rejected?",
+      "answer": "Students can raise a ticket on the ERP Scholarship Desk or visit Room 104 (Student Welfare & Scholarship Office) during weekday office hours with their application ID and rejection remarks for manual review.",
+      "category": "Scholarships",
+      "alternative_questions": [
+        "Scholarship application rejected or stuck in verification",
+        "Whom to contact for scholarship queries?",
+        "Scholarship helpdesk room number and support"
+      ],
+      "tags": ["helpdesk", "scholarship", "rejected", "pending", "contact"],
+      "source_reference": "HIT Demo Scholarship Policy §6.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-001",
+      "question": "When are the semester examinations held?",
+      "answer": "Under the demo academic calendar, Odd Semester end-term examinations are conducted in late November to mid-December, and Even Semester end-term examinations take place in late April to May. Mid-semester tests occur around Week 8 of each term.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "When do sem exams start?",
+        "Semester examination schedule for odd and even terms",
+        "Dates for mid-term and end-semester exams"
+      ],
+      "tags": ["exams", "semester", "schedule", "dates", "end-sem"],
+      "source_reference": "HIT Demo Examination Manual §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-002",
+      "question": "What is the weightage between internal assessment and end-semester exams?",
+      "answer": "Theory courses follow a 40:60 evaluation split: 40% Continuous Internal Evaluation (mid-semester test, quizzes, assignments) and 60% End-Semester Examination. Laboratory courses are assessed 50% continuously and 50% via final practical exam.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "How are internal and external marks split?",
+        "Weightage of mid-sem, assignments, and final exam",
+        "Marks distribution for theory and lab courses"
+      ],
+      "tags": ["weightage", "internal", "external", "marks", "evaluation"],
+      "source_reference": "HIT Demo Examination Manual §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-003",
+      "question": "What is the minimum passing score in a course?",
+      "answer": "To pass a theory course, a student must score at least 40% overall (internal + end-semester combined) AND at least 35% in the end-semester exam itself. Passing a course earns grade P (4 grade points) or higher.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "Minimum marks needed to pass an exam",
+        "Pass percentage for internal and final tests",
+        "What is the passing grade in B.Tech?"
+      ],
+      "tags": ["passing marks", "pass", "grade", "exams", "minimum"],
+      "source_reference": "HIT Demo Examination Manual §2.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-004",
+      "question": "How do I download my examination hall ticket or admit card?",
+      "answer": "Exam hall tickets are generated on the ERP Student Portal five days prior to the first exam once tuition dues are cleared and the 75% attendance requirement is verified.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "Where to get the exam admit card?",
+        "Download hall ticket from ERP",
+        "When are exam hall tickets released?"
+      ],
+      "tags": ["hall ticket", "admit card", "erp", "exams", "download"],
+      "source_reference": "HIT Demo Examination Manual §3.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-005",
+      "question": "How can I apply for answer-sheet revaluation or paper rechecking?",
+      "answer": "Students seeking answer-sheet review or revaluation must apply online via the ERP Examination tab within 7 calendar days of result publication and pay the per-subject revaluation fee.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "Process for exam paper rechecking or re-evaluation",
+        "How to challenge semester exam marks?",
+        "Deadline and steps for answer script revaluation"
+      ],
+      "tags": ["revaluation", "rechecking", "marks", "answer sheet", "exams"],
+      "source_reference": "HIT Demo Examination Manual §4.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-006",
+      "question": "How do supplementary or backlog examinations work?",
+      "answer": "Students who fail a course (grade F) can register for supplementary/backlog examinations held during the subsequent regular exam cycle or the Summer Term Makeup Window in June, subject to exam registration.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "When can I clear a failed subject or backlog?",
+        "How to register for supplementary or ATKT exams?",
+        "Summer makeup exam rules for backlogs"
+      ],
+      "tags": ["supplementary", "backlog", "atkt", "makeup", "fail"],
+      "source_reference": "HIT Demo Examination Manual §5.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-007",
+      "question": "Where are semester examination results published?",
+      "answer": "Provisional grade cards and SGPA/CGPA summaries are published on the ERP Student Portal under Examinations -> Results within three weeks after the final exam date.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "How do I check my semester exam results?",
+        "When are end-term results declared?",
+        "Where to view grade cards online?"
+      ],
+      "tags": ["results", "grade card", "erp", "exams", "sgpa"],
+      "source_reference": "HIT Demo Examination Manual §4.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-008",
+      "question": "What happens if I miss a mid-semester exam due to illness or college duty?",
+      "answer": "Students missing a mid-semester exam due to verified hospitalization or official inter-university representation may apply within 5 days to the Head of Department for a single Re-Mid-Semester Test.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "Can I write a makeup mid-term test if I was sick?",
+        "Missed internal exam policy",
+        "Medical excuse for mid-semester exam"
+      ],
+      "tags": ["mid-semester", "missed exam", "makeup", "medical", "retest"],
+      "source_reference": "HIT Demo Examination Manual §2.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-009",
+      "question": "What items are prohibited inside the examination hall?",
+      "answer": "Smartwatches, mobile phones, Bluetooth earbuds, programmable calculators (unless explicitly approved), and unauthorized handwritten notes are strictly prohibited inside exam halls; carrying electronic devices may lead to malpractice cancellation.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "Are scientific calculators or smartwatches allowed in exams?",
+        "Exam hall rules and prohibited items",
+        "What happens if a mobile phone is found in the exam room?"
+      ],
+      "tags": ["exam rules", "calculator", "smartwatch", "mobile", "malpractice"],
+      "source_reference": "HIT Demo Examination Manual §3.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-010",
+      "question": "How is the final practical and viva examination conducted?",
+      "answer": "End-semester lab examinations are conducted in the week preceding written theory exams by an internal faculty member and an external examiner, covering lab execution, viva-voce, and certified lab records.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "When are practical and viva exams held?",
+        "How are lab exams graded?",
+        "External practical exam schedule"
+      ],
+      "tags": ["practical", "viva", "lab exam", "examiner", "schedule"],
+      "source_reference": "HIT Demo Examination Manual §2.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-011",
+      "question": "What is the penalty for examination malpractice or unfair means?",
+      "answer": "Any candidate caught using unfair means is reported to the Unfair Means Committee (UMC); depending on severity, penalties range from cancellation of that paper to cancellation of the entire semester's examinations.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "Consequences of cheating in semester exams",
+        "What does the Unfair Means Committee do?",
+        "Malpractice punishment rules"
+      ],
+      "tags": ["malpractice", "cheating", "umc", "penalty", "exams"],
+      "source_reference": "HIT Demo Examination Manual §3.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-012",
+      "question": "Can students retake a passed subject for grade improvement?",
+      "answer": "Yes, a student may apply for grade improvement in up to two theory courses per year (with Grade C or P) within the immediate next exam cycle; the higher of the two grades is retained.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "Can I rewrite an exam to improve my CGPA?",
+        "Grade improvement examination rules",
+        "Retaking a low-grade subject"
+      ],
+      "tags": ["improvement", "retake", "cgpa", "grade", "exams"],
+      "source_reference": "HIT Demo Examination Manual §5.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-013",
+      "question": "Are extra time or scribe accommodations provided for students with disabilities?",
+      "answer": "Yes, students with documented learning, visual, or physical disabilities receive 20 minutes per hour of extra exam time and/or an approved scribe upon submitting disability documentation to the Controller of Examinations 15 days before exams.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "How to request a scribe or extra time for exams?",
+        "Exam accommodations for PwD students",
+        "Special arrangements in exam hall"
+      ],
+      "tags": ["scribe", "pwd", "extra time", "accommodation", "exams"],
+      "source_reference": "HIT Demo Examination Manual §3.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-014",
+      "question": "Where can I find previous years' exam question papers?",
+      "answer": "Past five years of end-semester question papers are archived digitally in the Central Library Institutional Repository accessible via campus Wi-Fi or student VPN login.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "How to download old question papers?",
+        "Previous semester exam paper archive",
+        "Past papers for exam preparation"
+      ],
+      "tags": ["question papers", "previous years", "archive", "exams", "repository"],
+      "source_reference": "HIT Demo Library & Exam Guide §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-015",
+      "question": "How is exam seating arrangement communicated to students?",
+      "answer": "Room numbers and seat matrices are published on the ERP Notice Board and displayed outside each examination block 24 hours before every exam session.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "Where do I check my exam room number?",
+        "Finding seating chart for semester tests",
+        "Exam seating plan notice"
+      ],
+      "tags": ["seating", "room number", "exam hall", "notice", "exams"],
+      "source_reference": "HIT Demo Examination Manual §3.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-016",
+      "question": "How is an 'I' (Incomplete) grade resolved?",
+      "answer": "An 'I' grade is temporarily assigned only for approved medical absence during final exams or pending project viva and must be cleared within the next makeup window before converting to a regular letter grade.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "What does an Incomplete I grade mean on my marksheet?",
+        "How to clear an I grade?",
+        "Rules for incomplete examination grade"
+      ],
+      "tags": ["incomplete", "grade", "exams", "makeup", "result"],
+      "source_reference": "HIT Demo Examination Manual §4.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-017",
+      "question": "How can I view my evaluated answer script before deciding on revaluation?",
+      "answer": "Students may apply for a scanned photocopy of their evaluated answer booklet within 4 days of result release through the Exam Cell portal before submitting a formal revaluation request.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "Can I see my checked exam paper?",
+        "Request photocopy of answer sheet",
+        "Inspect graded exam booklet"
+      ],
+      "tags": ["photocopy", "answer script", "revaluation", "exam cell"],
+      "source_reference": "HIT Demo Examination Manual §4.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "EXM-018",
+      "question": "When is the consolidated final marksheet and provisional degree issued?",
+      "answer": "Upon clearing all 160 credits, the Controller of Examinations issues the Consolidated Grade Statement and Provisional Degree Certificate within 20 working days of final Semester 8 result declaration.",
+      "category": "Examinations",
+      "alternative_questions": [
+        "How soon after graduation do we get provisional certificate?",
+        "Issuance of final consolidated marksheet",
+        "When are graduation transcripts ready?"
+      ],
+      "tags": ["provisional degree", "consolidated marksheet", "graduation", "exams"],
+      "source_reference": "HIT Demo Examination Manual §6.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-001",
+      "question": "Is campus Wi-Fi available for students and how do I connect?",
+      "answer": "High-speed campus Wi-Fi covers all academic buildings, labs, library, cafeteria, and hostels. Students connect to the 'HIT-Campus-Secure' SSID using their student roll number and ERP password.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "How to log in to college Wi-Fi?",
+        "Does the campus have free internet for students?",
+        "Wi-Fi credentials and coverage"
+      ],
+      "tags": ["wifi", "internet", "network", "campus", "erp"],
+      "source_reference": "HIT Demo IT Facilities Guide §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-002",
+      "question": "What computing and specialized laboratories are on campus?",
+      "answer": "The campus houses AI & Data Science GPU workstations, Cloud & Networking Labs, IoT/Embedded Systems Labs, Robotics Maker Space, CAD/CAM Lab, and Electronics Instrumentation Labs open during extended weekday hours.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Are there GPU or AI labs for CSE students?",
+        "What technical laboratories are available?",
+        "Lab timings and hardware facilities"
+      ],
+      "tags": ["laboratories", "gpu", "ai lab", "robotics", "facilities"],
+      "source_reference": "HIT Demo Facilities Guide §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-003",
+      "question": "What medical and healthcare facilities exist on campus?",
+      "answer": "The Campus Health Centre operates with a qualified resident nurse from 8:00 AM to 8:00 PM, visiting doctors during morning and evening clinics, basic first-aid/pharmacy support, and a 24/7 ambulance tie-up with a nearby hospital.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Is there a doctor or clinic inside the college?",
+        "Emergency medical help and ambulance on campus",
+        "Campus infirmary timings"
+      ],
+      "tags": ["medical", "health centre", "doctor", "ambulance", "infirmary"],
+      "source_reference": "HIT Demo Facilities Guide §3.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-004",
+      "question": "What sports and gymnasium facilities are available to students?",
+      "answer": "Campus sports infrastructure includes a floodlit cricket/football ground, synthetic basketball and volleyball courts, indoor badminton and table tennis hall, and an air-conditioned fitness gymnasium open 6:00 AM–9:00 AM and 4:00 PM–8:30 PM.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Is there a gym and badminton court on campus?",
+        "What outdoor and indoor sports facilities exist?",
+        "Gymnasium timings for students"
+      ],
+      "tags": ["sports", "gym", "cricket", "badminton", "fitness"],
+      "source_reference": "HIT Demo Facilities Guide §4.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-005",
+      "question": "What dining, cafeteria, and canteen options are on campus?",
+      "answer": "The Central Food Court and two departmental kiosks serve hygienic vegetarian and non-vegetarian meals, snacks, beverages, and freshly prepared South/North Indian menus from 7:30 AM to 9:00 PM.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Where is the college canteen and what are its hours?",
+        "Food options on campus",
+        "Cafeteria timings and menu"
+      ],
+      "tags": ["cafeteria", "canteen", "food", "dining", "timings"],
+      "source_reference": "HIT Demo Facilities Guide §5.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-006",
+      "question": "Is there an ATM or banking counter inside the campus?",
+      "answer": "Yes, a 24-hour multi-bank ATM booth and a student banking service counter are located near the Administrative Block Main Gate.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Where is the nearest ATM on campus?",
+        "Is there a bank branch inside college?",
+        "Cash withdrawal facility on campus"
+      ],
+      "tags": ["atm", "bank", "cash", "campus", "facilities"],
+      "source_reference": "HIT Demo Facilities Guide §5.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-007",
+      "question": "Is the campus accessible for students with physical disabilities?",
+      "answer": "All academic buildings, Central Library, auditorium, and ground-floor hostels feature wheelchair ramps, tactile paving, elevators, and accessible restrooms in compliance with universal accessibility standards.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Wheelchair ramps and elevators in college buildings",
+        "Accessibility facilities for differently-abled students",
+        "Is the campus PwD-friendly?"
+      ],
+      "tags": ["accessibility", "wheelchair", "elevators", "pwd", "ramps"],
+      "source_reference": "HIT Demo Facilities Guide §6.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-008",
+      "question": "How can student clubs book the auditorium or seminar halls?",
+      "answer": "Registered student clubs and faculty coordinators can reserve the 600-seat Main Auditorium or departmental seminar halls via the Campus Event Booking portal at least 7 days prior with faculty advisor endorsement.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Procedure to book an auditorium for a college event",
+        "Can clubs reserve seminar rooms?",
+        "Permission for event venues on campus"
+      ],
+      "tags": ["auditorium", "seminar hall", "booking", "events", "clubs"],
+      "source_reference": "HIT Demo Facilities Guide §6.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-009",
+      "question": "Are printing, photocopying, and stationery shops available on campus?",
+      "answer": "Yes, a student Reprographics & Stationery Centre beside Block B provides low-cost black-and-white/color printing, spiral binding, project report formatting, and engineering stationery from 8:30 AM to 6:30 PM.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Where can I print assignments or bind my project report?",
+        "Photocopy and stationery shop inside college",
+        "Campus printing services"
+      ],
+      "tags": ["printing", "photocopy", "stationery", "binding", "facilities"],
+      "source_reference": "HIT Demo Facilities Guide §5.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-010",
+      "question": "Is student vehicle parking available on campus?",
+      "answer": "Day-scholar two-wheeler and bicycle parking is provided near Gate 2 with a valid campus parking sticker issued by the Security Office; student four-wheelers require prior administrative permit.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Where can students park bikes or scooters?",
+        "How to get a campus parking pass?",
+        "Two-wheeler parking rules in college"
+      ],
+      "tags": ["parking", "two-wheeler", "bike", "sticker", "security"],
+      "source_reference": "HIT Demo Facilities Guide §6.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-011",
+      "question": "What security and CCTV measures are in place on campus?",
+      "answer": "The campus has 24/7 trained security personnel at entry gates, mandatory ID-card verification, CCTV coverage across corridors and common areas, and emergency helpline intercoms across hostel and academic zones.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "How safe is the campus at night?",
+        "CCTV and security guard coverage",
+        "Campus emergency security contact"
+      ],
+      "tags": ["security", "cctv", "safety", "id card", "campus"],
+      "source_reference": "HIT Demo Facilities Guide §6.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-012",
+      "question": "What technical and cultural student clubs exist on campus?",
+      "answer": "Active student chapters include IEEE, ACM Coding Club, Robotics Society, Data Science Guild, Literary & Debate Club, Photography Club, Music Collective, and National Service Scheme (NSS).",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "List of coding, robotics, and cultural clubs",
+        "How to join student societies and technical chapters?",
+        "Extracurricular activities on campus"
+      ],
+      "tags": ["clubs", "ieee", "acm", "robotics", "nss", "cultural"],
+      "source_reference": "HIT Demo Student Life Guide §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-013",
+      "question": "What licensed software tools are provided free to students?",
+      "answer": "Students receive campus-licensed access to JetBrains Educational Suite, MATLAB Campus License, AutoCAD Educational, Microsoft 365 Education, and cloud lab credits through their institute email ID.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Does the college provide free MATLAB or Microsoft 365?",
+        "Student software licenses using college email",
+        "Free engineering tools for students"
+      ],
+      "tags": ["software", "matlab", "microsoft 365", "jetbrains", "license"],
+      "source_reference": "HIT Demo IT Facilities Guide §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-014",
+      "question": "Are safe drinking water stations and clean restrooms available across blocks?",
+      "answer": "RO-purified chilled drinking water dispensers and regularly sanitized restrooms are located on every floor of all academic blocks, workshops, library, and hostels.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Where are water coolers in the academic blocks?",
+        "Drinking water and sanitation facilities",
+        "Are RO water stations on every floor?"
+      ],
+      "tags": ["drinking water", "ro water", "restrooms", "hygiene", "campus"],
+      "source_reference": "HIT Demo Facilities Guide §6.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-015",
+      "question": "How do I get technical help if my campus email or ERP login fails?",
+      "answer": "Contact the Campus IT Helpdesk in Block A Room 102 or email helpdesk@hit-demo.edu (fictional demo address) with your roll number for password resets and Wi-Fi/ERP account troubleshooting.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Forgot ERP portal password",
+        "Who fixes student email and Wi-Fi login issues?",
+        "IT support desk location"
+      ],
+      "tags": ["it helpdesk", "erp", "password", "email", "wifi"],
+      "source_reference": "HIT Demo IT Facilities Guide §1.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-016",
+      "question": "Are there quiet study lounges or group discussion rooms outside classrooms?",
+      "answer": "Yes, Student Innovation Lounges on the second floor of Block A and Block C offer power outlets, whiteboards, and reservable 6-person group project pods.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Where can groups work on projects together?",
+        "Quiet study rooms and collaboration spaces",
+        "Are there discussion pods with whiteboards?"
+      ],
+      "tags": ["study lounge", "group discussion", "pods", "collaboration", "campus"],
+      "source_reference": "HIT Demo Facilities Guide §2.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-017",
+      "question": "Does the college maintain backup power and green energy infrastructure?",
+      "answer": "Yes, all computer labs, server rooms, classrooms, and hostels have uninterrupted diesel/solar hybrid power backup, with rooftop solar panels meeting roughly 35% of daytime demo campus electricity needs.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Is there power backup during electricity cuts?",
+        "Campus solar and sustainability initiatives",
+        "Do labs and hostels have generator backup?"
+      ],
+      "tags": ["power backup", "solar", "electricity", "green campus", "facilities"],
+      "source_reference": "HIT Demo Facilities Guide §6.6",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "CAM-018",
+      "question": "Where is the Campus Lost and Found desk located?",
+      "answer": "Lost items found on campus are logged at the Main Gate Security Office and displayed on the Student Notice Board on ERP; owners may claim items by showing their student ID.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "I lost my ID card or laptop charger on campus, where should I check?",
+        "Lost and found office location",
+        "How to report or claim missing items?"
+      ],
+      "tags": ["lost and found", "security", "missing item", "campus"],
+      "source_reference": "HIT Demo Facilities Guide §6.7",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-001",
+      "question": "What are the Central Library opening and closing hours?",
+      "answer": "The Central Library operates Monday to Saturday from 8:00 AM to 9:00 PM, and Sundays from 10:00 AM to 5:00 PM. During semester examination weeks, reading hall hours extend until midnight.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "When does the college library open and close?",
+        "Is the library open on Sundays and during exams?",
+        "Library timings and late-night reading room"
+      ],
+      "tags": ["library", "timings", "hours", "reading hall", "sunday"],
+      "source_reference": "HIT Demo Library Handbook §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-002",
+      "question": "How many books can a student borrow and for how long?",
+      "answer": "Undergraduate students can borrow up to 4 books at a time for 14 days, while postgraduate (M.Tech) students and final-year project students may borrow up to 6 books for 21 days using their RFID student ID card.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "Library book borrowing limit and loan duration",
+        "How many days can I keep a library book?",
+        "Maximum books allowed for B.Tech students"
+      ],
+      "tags": ["borrow", "books", "limit", "duration", "library"],
+      "source_reference": "HIT Demo Library Handbook §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-003",
+      "question": "What is the late fine for overdue library books?",
+      "answer": "Overdue books incur a fine of INR 2 per book per day after the due date. Students may renew borrowed books once online for 7 additional days if no other student has reserved the title.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "How much is the overdue penalty per day in the library?",
+        "Can I renew a library book online?",
+        "Late return charges for books"
+      ],
+      "tags": ["fine", "overdue", "renew", "library", "books"],
+      "source_reference": "HIT Demo Library Handbook §2.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-004",
+      "question": "How do students access IEEE, Springer, and other digital journals?",
+      "answer": "Subscribed e-journals (including IEEE Xplore, SpringerLink, ScienceDirect demo bundles, and e-books) are accessible seamlessly on campus Wi-Fi or off-campus via the Library Remote Access (Shibboleth/EZproxy) portal.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "Can I download IEEE papers from home?",
+        "Remote access to library e-resources and research journals",
+        "Digital library subscriptions"
+      ],
+      "tags": ["ieee", "springer", "journals", "e-resources", "remote access", "library"],
+      "source_reference": "HIT Demo Library Handbook §3.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-005",
+      "question": "How can I search whether a book is available in the library?",
+      "answer": "Use the Web OPAC (Online Public Access Catalog) terminal inside the library or on the Library Portal to search by title, author, ISBN, or subject and view real-time shelf location and copy availability.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "Check library book availability online",
+        "How to use the library OPAC catalog?",
+        "Find shelf number of a textbook"
+      ],
+      "tags": ["opac", "catalog", "search", "book availability", "library"],
+      "source_reference": "HIT Demo Library Handbook §1.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-006",
+      "question": "What happens if a borrowed library book is lost or damaged?",
+      "answer": "If a book is lost or severely damaged, the borrower must immediately inform the Librarian and replace it with a brand-new copy of the same or latest edition, or pay the current replacement cost plus a 10% processing fee.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "Penalty for losing a library book",
+        "I misplaced my issued textbook, what should I do?",
+        "Damaged library book replacement policy"
+      ],
+      "tags": ["lost book", "damaged", "replacement", "library", "penalty"],
+      "source_reference": "HIT Demo Library Handbook §2.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-007",
+      "question": "Are reference books or competitive exam guides available for overnight issue?",
+      "answer": "Reference-only textbooks and GATE/GRE preparation guides cannot leave the library during the day, but students may check out designated Reference Reserve copies overnight between 7:30 PM and 9:30 AM next morning.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "Can I borrow GATE preparation books from the library?",
+        "Overnight issue rules for reference textbooks",
+        "Are reference section books lent out?"
+      ],
+      "tags": ["reference", "gate", "overnight", "textbooks", "library"],
+      "source_reference": "HIT Demo Library Handbook §2.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-008",
+      "question": "Does the library have a Book Bank scheme for semester-long textbook borrowing?",
+      "answer": "Yes, the Library Book Bank allows financially needy and merit students to borrow a set of up to 5 core semester textbooks for the entire semester at a nominal INR 100 maintenance fee.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "Can I borrow textbooks for the whole semester?",
+        "How does the library book bank work?",
+        "Semester textbook rental scheme"
+      ],
+      "tags": ["book bank", "semester", "textbooks", "library", "rental"],
+      "source_reference": "HIT Demo Library Handbook §2.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-009",
+      "question": "Can students request the library to purchase new books?",
+      "answer": "Yes, students and faculty can submit a 'Recommend a Title' form on the Library Portal with ISBN and course relevance; approved titles are procured in the quarterly library acquisition cycle.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "How to suggest a new textbook for the library to buy?",
+        "Book purchase recommendation process",
+        "Requesting missing titles in library"
+      ],
+      "tags": ["recommend", "purchase", "new books", "library", "acquisition"],
+      "source_reference": "HIT Demo Library Handbook §4.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-010",
+      "question": "Are laptops and power sockets allowed inside the library reading hall?",
+      "answer": "Yes, personal laptops are permitted in the Silent Reading Zone and Digital Commons, which offer individual power outlets and high-speed Wi-Fi; audio calls are restricted to external corridor zones.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "Can I bring my laptop to study in the library?",
+        "Are charging points available on library desks?",
+        "Library silence and laptop rules"
+      ],
+      "tags": ["laptop", "charging", "reading hall", "wifi", "library"],
+      "source_reference": "HIT Demo Library Handbook §1.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-011",
+      "question": "Is there a plagiarism checking tool available through the library?",
+      "answer": "Final-year project students and M.Tech researchers can request similarity reports through the Library Research Support Desk using the institute's academic plagiarism-check license prior to thesis submission.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "How do I run a Turnitin or plagiarism check on my thesis?",
+        "Similarity report for project report from library",
+        "Thesis plagiarism verification service"
+      ],
+      "tags": ["plagiarism", "thesis", "similarity report", "library", "research"],
+      "source_reference": "HIT Demo Library Handbook §3.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-012",
+      "question": "How do students obtain a Library No-Dues Clearance?",
+      "answer": "At graduation or withdrawal, students return all borrowed books, clear any pending overdue fines at the Circulation Desk, and receive automatic digital No-Dues clearance on ERP.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "Library clearance process before graduation",
+        "How to get library no-dues certificate?",
+        "Clearing library account"
+      ],
+      "tags": ["no-dues", "clearance", "graduation", "library", "fines"],
+      "source_reference": "HIT Demo Library Handbook §4.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "LIB-013",
+      "question": "Are multimedia workstations and assistive readers available in the library?",
+      "answer": "The Digital Library wing contains 30 desktop workstations for NPTEL/e-learning viewing and two screen-reader-equipped stations with magnifiers for visually impaired students.",
+      "category": "Library Services",
+      "alternative_questions": [
+        "Are computers available inside the library?",
+        "Library screen reader and assistive tech for students",
+        "Digital library PC facilities"
+      ],
+      "tags": ["computers", "digital library", "assistive", "workstations", "library"],
+      "source_reference": "HIT Demo Library Handbook §3.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-001",
+      "question": "Is hostel accommodation available for students?",
+      "answer": "Yes, Horizon Institute of Technology provides separate on-campus hostels for boys and girls with single, twin-sharing, and triple-sharing rooms. Allotment is processed based on distance from home, intake priority, and timely hostel fee submission.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "Does the college have hostel facilities?",
+        "Are boys and girls hostels available on campus?",
+        "Room types and hostel availability"
+      ],
+      "tags": ["hostel", "accommodation", "rooms", "boys", "girls"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-002",
+      "question": "What are the annual hostel and mess charges?",
+      "answer": "In the demo fee table, annual hostel accommodation ranges from INR 55,000 (triple-sharing non-AC) to INR 85,000 (twin-sharing AC), while the mandatory dining mess charge is INR 42,000 per academic year.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "How much does the college hostel and mess cost?",
+        "Hostel room rent for AC and non-AC rooms",
+        "Mess charges per year"
+      ],
+      "tags": ["hostel fees", "mess", "rent", "ac", "charges"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §1.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-003",
+      "question": "What amenities are provided inside the hostel rooms and blocks?",
+      "answer": "Each hostel room includes a bed, mattress, study table, chair, and wardrobe. Hostel blocks provide high-speed Wi-Fi, 24/7 RO drinking water, solar-heated water, laundry machines, common TV/recreation rooms, and power backup.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "What furniture and facilities are in hostel rooms?",
+        "Is laundry and hot water available in hostels?",
+        "Hostel Wi-Fi and common room amenities"
+      ],
+      "tags": ["hostel", "amenities", "laundry", "furniture", "wifi"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §1.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-004",
+      "question": "What are the hostel gate curfew timings and outpass rules?",
+      "answer": "Hostel residents must return to campus by 9:30 PM on weekdays and 10:00 PM on weekends. Overnight or weekend out-station leave requires submitting a digital outpass on the Hostel Portal approved by the Warden and notified to parents.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "Hostel entry deadline and curfew time",
+        "How do I apply for a night-out or weekend outpass?",
+        "Warden permission rules for leaving hostel"
+      ],
+      "tags": ["curfew", "outpass", "warden", "hostel", "timings"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-005",
+      "question": "How is hostel mess food managed and can dietary needs be accommodated?",
+      "answer": "The student-represented Mess Committee oversees weekly rotating nutritious menus covering breakfast, lunch, evening snacks, and dinner. Special Jain/vegan or medical-diet meals can be requested at the start of the semester.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "Quality and menu of hostel mess food",
+        "Are vegetarian and special diet meals available?",
+        "Mess timings and student mess committee"
+      ],
+      "tags": ["mess", "food", "diet", "vegetarian", "hostel"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §2.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-006",
+      "question": "Can parents or guests stay temporarily near or on campus?",
+      "answer": "Parents visiting students may book rooms in the Campus Guest House (up to 3 days) through the Hostel Office at least 5 days in advance; unauthorized overnight guests are not permitted inside student hostel rooms.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "Is there a guest house for visiting parents?",
+        "Can friends or family stay in my hostel room?",
+        "Guest accommodation policy"
+      ],
+      "tags": ["guest house", "parents", "visitors", "hostel", "stay"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §2.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-007",
+      "question": "Does the college provide bus transportation for day scholars?",
+      "answer": "Yes, Horizon Institute of Technology operates 18 GPS-tracked college buses across major city corridors and nearby suburbs for day scholars, arriving on campus by 8:45 AM and departing at 5:00 PM.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "Are college buses available from the city?",
+        "Bus routes and timings for day-scholar students",
+        "Transportation service details"
+      ],
+      "tags": ["bus", "transportation", "day scholar", "routes", "shuttle"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §3.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-008",
+      "question": "How do I apply for a college bus pass and what is the transport fee?",
+      "answer": "Day scholars apply for an annual or semester bus pass via the ERP Transport Module by selecting their nearest boarding point. Demo annual bus fees range from INR 18,000 to INR 28,000 depending on route distance zone.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "How much does the college bus pass cost?",
+        "Apply for student transport pass on ERP",
+        "Bus fee slabs by distance"
+      ],
+      "tags": ["bus pass", "transport fee", "erp", "route", "commute"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §3.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-009",
+      "question": "Is there a campus shuttle connecting hostels, main gate, and academic blocks?",
+      "answer": "Yes, eco-friendly electric campus buggies run every 10 minutes between the Main Gate, Residential Hostels, and Academic Blocks during peak morning, lunch, and evening hours, with priority seating for injured or PwD students.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "Internal shuttle inside the campus",
+        "How far are hostels from classrooms?",
+        "Campus e-rickshaw or buggy service"
+      ],
+      "tags": ["shuttle", "campus", "buggy", "hostel", "mobility"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §3.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-010",
+      "question": "How do students apply for hostel room allotment?",
+      "answer": "Newly admitted students apply via the Hostel Allotment section on the Admissions/ERP portal after paying seat confirmation fees. Rooms are allocated in order of application timestamp and hometown distance.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "How to book a hostel room after admission?",
+        "Hostel application process for first year",
+        "When does hostel allotment happen?"
+      ],
+      "tags": ["hostel allotment", "apply", "admission", "room", "erp"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §1.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-011",
+      "question": "How do hostel residents report electrical or plumbing maintenance issues?",
+      "answer": "Residents log maintenance requests (fan, lighting, Wi-Fi, plumbing, or furniture) through the Hostel Maintenance Portal or the Hostel Caretaker register; routine repairs are resolved within 24 hours.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "My hostel room light or tap is broken, whom do I tell?",
+        "Hostel repair and maintenance complaint process",
+        "Report Wi-Fi or electrical issue in hostel"
+      ],
+      "tags": ["maintenance", "repair", "hostel", "complaint", "plumber"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §2.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-012",
+      "question": "Are high-power appliances like induction stoves or heaters allowed in hostels?",
+      "answer": "For fire and electrical safety, personal electric heaters, induction cooktops, irons, and immersion rods are prohibited inside student rooms; designated common pantry/ironing bays are provided on each floor.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "Can I bring an electric kettle or iron to the hostel?",
+        "Prohibited appliances in hostel rooms",
+        "Hostel electrical safety rules"
+      ],
+      "tags": ["appliances", "hostel rules", "kettle", "iron", "safety"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §2.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "HST-013",
+      "question": "Can a student switch from hostel residence to day-scholar status mid-year?",
+      "answer": "Hostel allotment is committed per academic year; mid-year withdrawal is allowed only at semester break with parent consent and 30 days' prior notice, with pro-rata mess refund per hostel rules.",
+      "category": "Hostel and Transportation",
+      "alternative_questions": [
+        "Can I vacate the hostel after one semester?",
+        "Hostel withdrawal and mess fee refund",
+        "Leaving hostel to live outside campus"
+      ],
+      "tags": ["vacate", "hostel withdrawal", "refund", "day scholar", "mess"],
+      "source_reference": "HIT Demo Hostel & Transport Guide §1.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-001",
+      "question": "Are confidential mental health and counseling services available on campus?",
+      "answer": "Yes, the Student Wellness & Counseling Centre offers free, strictly confidential 1-on-1 sessions with licensed counselors Monday to Saturday (9:30 AM–5:30 PM), bookable anonymously via the Wellness Portal or walk-in.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Is there a college counselor for stress or anxiety?",
+        "Confidential mental health support for students",
+        "How to book a counseling appointment?"
+      ],
+      "tags": ["counseling", "mental health", "wellness", "support", "stress"],
+      "source_reference": "HIT Demo Student Support Charter §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-002",
+      "question": "What is the college's anti-ragging policy and helpline?",
+      "answer": "Horizon Institute of Technology enforces a strict zero-tolerance anti-ragging policy. Every student and parent signs an annual anti-ragging undertaking, and incidents can be reported 24/7 to the Anti-Ragging Squad helpline or national helpline.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "How do I report ragging or senior harassment?",
+        "Anti-ragging committee contact and rules",
+        "Is ragging strictly banned on campus?"
+      ],
+      "tags": ["anti-ragging", "helpline", "harassment", "safety", "support"],
+      "source_reference": "HIT Demo Student Support Charter §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-003",
+      "question": "How can students file a grievance or formal complaint?",
+      "answer": "Students may submit academic, administrative, or facility grievances on the Online Grievance Redressal Portal (with optional confidentiality) for review by the Grievance Redressal Committee within 7 working days.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Where to submit a formal student complaint?",
+        "Grievance redressal portal and timeline",
+        "How are student complaints resolved?"
+      ],
+      "tags": ["grievance", "complaint", "redressal", "portal", "support"],
+      "source_reference": "HIT Demo Student Support Charter §3.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-004",
+      "question": "How does the Internal Complaints Committee (ICC) handle harassment concerns?",
+      "answer": "The Internal Complaints Committee (ICC) investigates sexual harassment or gender-based misconduct complaints sensitively, confidentially, and promptly under statutory guidelines, providing protective interim support to complainants.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Who handles sexual harassment complaints on campus?",
+        "Women's grievance and ICC contact",
+        "Safe reporting mechanism for misconduct"
+      ],
+      "tags": ["icc", "harassment", "safety", "confidential", "support"],
+      "source_reference": "HIT Demo Student Support Charter §2.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-005",
+      "question": "Is there an Equal Opportunity and Disability Support Cell?",
+      "answer": "Yes, the Equal Opportunity & Accessibility Cell coordinates assistive technology, exam scribe arrangements, classroom seating accessibility, and scholarship facilitation for students with disabilities and underrepresented backgrounds.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Support services for disabled students",
+        "Who manages PwD accommodations on campus?",
+        "Equal opportunity cell services"
+      ],
+      "tags": ["disability", "pwd", "equal opportunity", "accessibility", "support"],
+      "source_reference": "HIT Demo Student Support Charter §4.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-006",
+      "question": "Is there a peer mentorship or buddy program for first-year students?",
+      "answer": "Yes, every incoming first-year student is paired with a trained senior Peer Mentor from the Student Mentorship Guild to assist with academic adjustment, hostel settling, and campus navigation during the first semester.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Do freshers get senior buddies or mentors?",
+        "First-year peer mentorship program",
+        "Help settling into college life"
+      ],
+      "tags": ["peer mentor", "freshers", "buddy", "mentorship", "support"],
+      "source_reference": "HIT Demo Student Support Charter §1.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-007",
+      "question": "How do students apply for travel or event duty leave for competitions?",
+      "answer": "Students representing the college in approved hackathons, sports tournaments, or conferences submit an official Duty Leave form with event invitation and HOD approval prior to travel so attendance is credited.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Will I get attendance credit for participating in external hackathons or sports?",
+        "How to apply for OD or duty leave?",
+        "On-duty leave rules for competitions"
+      ],
+      "tags": ["duty leave", "od", "hackathon", "sports", "attendance"],
+      "source_reference": "HIT Demo Academic Handbook §4.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-008",
+      "question": "Does the college provide student group accident or health insurance?",
+      "answer": "All enrolled full-time students are covered under a demo Group Student Medical & Accident Insurance policy during their active degree tenure; claim forms are coordinated through the Student Welfare Office.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Are students covered by medical insurance?",
+        "How to claim student accident insurance?",
+        "Campus health insurance details"
+      ],
+      "tags": ["insurance", "medical", "accident", "welfare", "support"],
+      "source_reference": "HIT Demo Student Support Charter §5.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-009",
+      "question": "Are English communication and soft-skills workshops available?",
+      "answer": "Yes, the Language & Communication Lab runs weekly spoken English, technical presentation, and academic writing workshops especially tailored for students transitioning from regional-medium schools.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Help with English speaking and presentation skills",
+        "Communication lab workshops for students",
+        "Soft skills training on campus"
+      ],
+      "tags": ["english", "communication", "soft skills", "workshops", "support"],
+      "source_reference": "HIT Demo Student Support Charter §1.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-010",
+      "question": "What support exists for international students with visa or FRRO formalities?",
+      "answer": "The International Student Cell provides bonafide letters, residence verification, and step-by-step guidance for FRRO registration, visa extensions, and local cultural orientation.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Visa extension and FRRO help for foreign students",
+        "International student support desk",
+        "Who assists overseas students on campus?"
+      ],
+      "tags": ["international", "visa", "frro", "support", "foreign students"],
+      "source_reference": "HIT Demo Student Support Charter §4.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-011",
+      "question": "How can a student start a new student club or technical chapter?",
+      "answer": "A group of at least 15 students with a proposed charter, annual activity plan, and one faculty advisor may submit a New Club Proposal to the Dean of Student Affairs at the start of each semester.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Steps to register a new college club",
+        "Minimum members required to form a student society",
+        "Permission to start a student chapter"
+      ],
+      "tags": ["new club", "student affairs", "society", "charter", "support"],
+      "source_reference": "HIT Demo Student Life Guide §1.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-012",
+      "question": "Can student teams get travel grants for national technical competitions?",
+      "answer": "Yes, teams shortlisted for national finals (such as Smart India Hackathon or robotics nationals) may apply for partial rail-fare and registration reimbursement from the Student Innovation Travel Fund.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Does college sponsor travel for external hackathons?",
+        "Reimbursement for national competition registration fees",
+        "Student travel grant policy"
+      ],
+      "tags": ["travel grant", "hackathon", "reimbursement", "competitions", "support"],
+      "source_reference": "HIT Demo Innovation Cell §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SUP-013",
+      "question": "Is there a 24/7 emergency helpline for students on or off campus?",
+      "answer": "Yes, students in urgent medical, safety, or psychological distress can contact the 24/7 Campus Emergency Desk via the toll-free campus helpline printed on the back of every student ID card.",
+      "category": "Student Support",
+      "alternative_questions": [
+        "Who to call during an urgent campus emergency at night?",
+        "24/7 student safety helpline",
+        "Emergency phone number on student ID"
+      ],
+      "tags": ["emergency", "24/7", "helpline", "safety", "support"],
+      "source_reference": "HIT Demo Student Support Charter §5.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-001",
+      "question": "How do I apply for a Bonafide Student Certificate?",
+      "answer": "Submit a Bonafide Certificate request under ERP -> Administrative Services -> Certificates, specifying the purpose (bank loan, passport, visa, or internship); digitally signed PDFs are issued within 2 working days.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "How to get a bonafide certificate from college?",
+        "Time taken to issue student bonafide letter",
+        "Apply for bonafide on ERP"
+      ],
+      "tags": ["bonafide", "certificate", "erp", "administrative", "document"],
+      "source_reference": "HIT Demo Administrative Manual §1.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-002",
+      "question": "How can I obtain official academic transcripts or duplicate marksheets?",
+      "answer": "Students and alumni can request sealed official transcripts or duplicate marksheets online through the Registrar Office Portal by uploading ID proof and paying the per-set processing fee; dispatch takes 5–7 working days.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "Process to get sealed transcripts for universities",
+        "I lost my marksheet, how do I get a duplicate?",
+        "Transcript application procedure"
+      ],
+      "tags": ["transcripts", "duplicate marksheet", "registrar", "certificates"],
+      "source_reference": "HIT Demo Administrative Manual §1.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-003",
+      "question": "What should I do if I lose my student ID card?",
+      "answer": "Immediately report the lost ID card on the ERP portal to deactivate RFID library/gate access, upload a brief declaration, pay the INR 250 replacement fee, and collect a new ID card from the Student Section within 3 working days.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "Lost college ID card replacement process",
+        "How to get a duplicate student identity card?",
+        "Fee for reissuing damaged or lost ID card"
+      ],
+      "tags": ["id card", "lost", "duplicate", "rfid", "replacement"],
+      "source_reference": "HIT Demo Administrative Manual §2.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-004",
+      "question": "How do students get a No Objection Certificate (NOC) for external internships?",
+      "answer": "Students needing an NOC for off-campus internships submit the company offer letter and duration details via ERP; the TPO and Department HOD digitally approve the NOC within 3 working days.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "How to apply for an internship NOC?",
+        "Who signs the No Objection Certificate?",
+        "NOC approval process for off-campus training"
+      ],
+      "tags": ["noc", "no objection certificate", "internship", "erp", "tpo"],
+      "source_reference": "HIT Demo Administrative Manual §1.4",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-005",
+      "question": "How are Transfer Certificate (TC), Migration, and Character Certificates issued?",
+      "answer": "After completing all departmental, library, hostel, and accounts No-Dues clearances on ERP, the Registrar Office issues the Transfer Certificate (TC), Migration Certificate, and Character Certificate within 5 working days.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "How do I apply for TC and Migration Certificate?",
+        "Process for getting character certificate after graduation",
+        "Clearance needed for Transfer Certificate"
+      ],
+      "tags": ["transfer certificate", "tc", "migration", "character certificate", "registrar"],
+      "source_reference": "HIT Demo Administrative Manual §1.5",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-006",
+      "question": "How do I download my tuition fee receipts for tax or reimbursement claims?",
+      "answer": "All verified tuition, hostel, and exam fee payment receipts are permanently archived as downloadable PDFs under ERP -> Finance -> Payment History.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "Where can I get a copy of my paid fee receipt?",
+        "Download tuition receipt for parent office reimbursement",
+        "Fee payment invoice on ERP"
+      ],
+      "tags": ["fee receipt", "invoice", "pdf", "erp", "accounts"],
+      "source_reference": "HIT Demo Accounts Circular §1.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-007",
+      "question": "How can I update my phone number, address, or spelling mistake in student records?",
+      "answer": "Contact details can be updated directly via ERP Profile Update with OTP verification, while legal name or date-of-birth corrections require submitting an application to the Registrar with Class 10 certificate and gazette proof.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "How to correct a name spelling error in college records?",
+        "Update student mobile number or parent address on ERP",
+        "Change personal details in student profile"
+      ],
+      "tags": ["name correction", "profile update", "erp", "registrar", "records"],
+      "source_reference": "HIT Demo Administrative Manual §2.3",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-008",
+      "question": "What are the Administrative and Accounts Office working hours?",
+      "answer": "The Administrative Block, Registrar Office, and Accounts Counter are open Monday to Friday from 9:30 AM to 5:00 PM (lunch break 1:15 PM–2:00 PM) and on the 1st and 3rd Saturdays from 9:30 AM to 1:00 PM.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "When is the college admin office open?",
+        "Accounts office timings and Saturday schedule",
+        "What time does the Registrar counter close?"
+      ],
+      "tags": ["office hours", "admin", "accounts", "registrar", "timings"],
+      "source_reference": "HIT Demo Administrative Manual §1.0",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-009",
+      "question": "How do external employers verify a graduate's degree authenticity?",
+      "answer": "Employers and background verification agencies submit verification requests through the Degree Verification Portal along with the graduate's consent and roll number; official verification replies are issued within 4 working days.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "Background check and degree verification for alumni",
+        "How can a company verify my B.Tech degree?",
+        "Employer verification desk"
+      ],
+      "tags": ["degree verification", "employer", "background check", "alumni", "registrar"],
+      "source_reference": "HIT Demo Administrative Manual §3.1",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-010",
+      "question": "How does the campus No-Dues clearance workflow operate before graduation?",
+      "answer": "Graduating students initiate an online No-Dues Clearance form on ERP routed sequentially through Library, Departmental Labs, Hostel/Transport, Sports, and Accounts, eliminating paper signatures.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "Steps for final year no-dues clearance",
+        "Which departments must approve graduation clearance?",
+        "Online no-dues form on ERP"
+      ],
+      "tags": ["no-dues", "clearance", "graduation", "erp", "administrative"],
+      "source_reference": "HIT Demo Administrative Manual §1.6",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-011",
+      "question": "When is the annual Convocation ceremony held and how do graduates register?",
+      "answer": "Annual Convocation is normally held in October/November for the graduating class. Eligible graduates register online on the Convocation Portal to choose in-person degree collection or insured postal dispatch.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "How do I receive my original degree certificate?",
+        "Convocation registration and dates",
+        "Can degree certificate be sent by post?"
+      ],
+      "tags": ["convocation", "degree certificate", "graduation", "postal", "registrar"],
+      "source_reference": "HIT Demo Administrative Manual §3.2",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-012",
+      "question": "Can the college issue a Medium of Instruction (MOI) certificate in English?",
+      "answer": "Yes, students applying for overseas universities or immigration may request an official Medium of Instruction (MOI) Certificate stating that all coursework was taught and examined in English via the ERP Certificates module.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "How to get a Medium of Instruction letter?",
+        "Certificate proving B.Tech was taught in English",
+        "MOI certificate request on ERP"
+      ],
+      "tags": ["moi", "medium of instruction", "english", "certificate", "abroad"],
+      "source_reference": "HIT Demo Administrative Manual §1.7",
+      "verification_status": "fictional_demo"
+    },
+    {
+      "faq_id": "SRV-013",
+      "question": "How do students authorize a representative or parent to collect documents?",
+      "answer": "If a student cannot collect original certificates in person, they must upload a signed Authorization Letter along with self-attested copies of both the student's and the representative's government photo ID.",
+      "category": "Administrative Services",
+      "alternative_questions": [
+        "Can my parents collect my degree or marksheet on my behalf?",
+        "Authorization letter for document pickup",
+        "Representative collection rules at Registrar office"
+      ],
+      "tags": ["authorization", "parents", "document collection", "registrar", "certificates"],
+      "source_reference": "HIT Demo Administrative Manual §2.4",
+      "verification_status": "fictional_demo"
+    }
+  ]
+}

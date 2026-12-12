@@ -1,0 +1,19 @@
+{
+  "description": "Sample knowledge base extension demonstrating dynamic FAQ addition without changing core application or retrieval code.",
+  "entries": [
+    {
+      "faq_id": "CAM-901",
+      "question": "Is there an electric vehicle (EV) charging station on campus?",
+      "answer": "In this demonstration extension entry, Horizon Institute of Technology provides two Level-2 electric scooter and car charging bays near Gate 2 Visitor Parking, accessible via campus RFID card.",
+      "category": "Campus Facilities",
+      "alternative_questions": [
+        "Where can I charge my electric scooter or EV on campus?",
+        "Does the college parking lot have EV charging points?",
+        "Electric vehicle charging facility at Horizon Institute"
+      ],
+      "tags": ["ev", "electric vehicle", "charging", "parking", "campus"],
+      "source_reference": "HIT Demo Sustainability Circular §2.1 (Extension Sample)",
+      "verification_status": "fictional_demo"
+    }
+  ]
+}
