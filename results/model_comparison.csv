@@ -1,0 +1,4 @@
+model,top1_accuracy,top3_accuracy,mrr,category_accuracy,decision_accuracy,answerable_acceptance_rate,unsupported_rejection_rate,unsupported_false_acceptance_rate,unsupported_f1,incorrect_rate_among_accepted,ambiguous_detection_rate,warm_avg_ms,warm_median_ms,warm_p95_ms
+tfidf,0.8659,0.9878,0.9228,0.9146,0.7589,0.7927,0.8889,0.0,0.8421,0.1077,0.3333,6.46,6.14,10.94
+semantic,0.9512,0.9878,0.9695,0.9756,0.8393,0.9512,0.6667,0.2222,0.8,0.0385,0.3333,24.95,24.32,36.98
+hybrid,0.9512,0.9878,0.9695,0.9634,0.8482,0.9024,0.8889,0.0556,0.9143,0.0135,0.4167,34.06,33.44,44.81

@@ -1,0 +1,541 @@
+{
+  "environment": {
+    "python_version": "3.14.5",
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "machine": "AMD64",
+    "timestamp_utc": "2026-12-12T14:21:17Z"
+  },
+  "dataset": {
+    "kb_entries": 160,
+    "kb_hash": "f01b3b4b9a52c0016cfb481cd48e739b0b258dc7c12ae63ec39789369132e1fc",
+    "dev_queries": 60,
+    "test_queries": 112,
+    "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "semantic_available": true
+  },
+  "dev_tuning": {
+    "hybrid_weights": {
+      "tuned_lexical_weight": 0.3,
+      "tuned_semantic_weight": 0.7,
+      "weight_sweep": [
+        {
+          "lexical_weight": 0.0,
+          "semantic_weight": 1.0,
+          "dev_top1_accuracy": 0.9318,
+          "dev_top3_accuracy": 1.0,
+          "dev_mrr": 0.9621
+        },
+        {
+          "lexical_weight": 0.2,
+          "semantic_weight": 0.8,
+          "dev_top1_accuracy": 0.9545,
+          "dev_top3_accuracy": 0.9773,
+          "dev_mrr": 0.9659
+        },
+        {
+          "lexical_weight": 0.3,
+          "semantic_weight": 0.7,
+          "dev_top1_accuracy": 0.9545,
+          "dev_top3_accuracy": 1.0,
+          "dev_mrr": 0.9735
+        },
+        {
+          "lexical_weight": 0.4,
+          "semantic_weight": 0.6,
+          "dev_top1_accuracy": 0.9318,
+          "dev_top3_accuracy": 1.0,
+          "dev_mrr": 0.9621
+        },
+        {
+          "lexical_weight": 0.5,
+          "semantic_weight": 0.5,
+          "dev_top1_accuracy": 0.9318,
+          "dev_top3_accuracy": 0.9773,
+          "dev_mrr": 0.9508
+        },
+        {
+          "lexical_weight": 0.6,
+          "semantic_weight": 0.4,
+          "dev_top1_accuracy": 0.8864,
+          "dev_top3_accuracy": 0.9773,
+          "dev_mrr": 0.928
+        },
+        {
+          "lexical_weight": 0.8,
+          "semantic_weight": 0.2,
+          "dev_top1_accuracy": 0.8409,
+          "dev_top3_accuracy": 0.9318,
+          "dev_mrr": 0.8864
+        },
+        {
+          "lexical_weight": 1.0,
+          "semantic_weight": 0.0,
+          "dev_top1_accuracy": 0.75,
+          "dev_top3_accuracy": 0.9318,
+          "dev_mrr": 0.8333
+        }
+      ]
+    },
+    "thresholds": {
+      "tfidf": {
+        "confident_min_score": 0.42,
+        "ambiguous_min_score": 0.34,
+        "min_margin": 0.02,
+        "dev_objective": 0.6561
+      },
+      "semantic": {
+        "confident_min_score": 0.5,
+        "ambiguous_min_score": 0.42,
+        "min_margin": 0.02,
+        "dev_objective": 0.8152
+      },
+      "hybrid": {
+        "confident_min_score": 0.54,
+        "ambiguous_min_score": 0.46,
+        "min_margin": 0.05,
+        "dev_objective": 0.8814
+      }
+    }
+  },
+  "selected_default_model": "hybrid",
+  "model_comparison": [
+    {
+      "model": "tfidf",
+      "top1_accuracy": 0.8659,
+      "top3_accuracy": 0.9878,
+      "mrr": 0.9228,
+      "category_accuracy": 0.9146,
+      "decision_accuracy": 0.7589,
+      "answerable_acceptance_rate": 0.7927,
+      "unsupported_rejection_rate": 0.8889,
+      "unsupported_false_acceptance_rate": 0.0,
+      "unsupported_f1": 0.8421,
+      "incorrect_rate_among_accepted": 0.1077,
+      "ambiguous_detection_rate": 0.3333,
+      "warm_avg_ms": 6.46,
+      "warm_median_ms": 6.14,
+      "warm_p95_ms": 10.94
+    },
+    {
+      "model": "semantic",
+      "top1_accuracy": 0.9512,
+      "top3_accuracy": 0.9878,
+      "mrr": 0.9695,
+      "category_accuracy": 0.9756,
+      "decision_accuracy": 0.8393,
+      "answerable_acceptance_rate": 0.9512,
+      "unsupported_rejection_rate": 0.6667,
+      "unsupported_false_acceptance_rate": 0.2222,
+      "unsupported_f1": 0.8,
+      "incorrect_rate_among_accepted": 0.0385,
+      "ambiguous_detection_rate": 0.3333,
+      "warm_avg_ms": 24.95,
+      "warm_median_ms": 24.32,
+      "warm_p95_ms": 36.98
+    },
+    {
+      "model": "hybrid",
+      "top1_accuracy": 0.9512,
+      "top3_accuracy": 0.9878,
+      "mrr": 0.9695,
+      "category_accuracy": 0.9634,
+      "decision_accuracy": 0.8482,
+      "answerable_acceptance_rate": 0.9024,
+      "unsupported_rejection_rate": 0.8889,
+      "unsupported_false_acceptance_rate": 0.0556,
+      "unsupported_f1": 0.9143,
+      "incorrect_rate_among_accepted": 0.0135,
+      "ambiguous_detection_rate": 0.4167,
+      "warm_avg_ms": 34.06,
+      "warm_median_ms": 33.44,
+      "warm_p95_ms": 44.81
+    }
+  ],
+  "models": {
+    "tfidf": {
+      "counts": {
+        "total_queries": 112,
+        "answerable_denominator": 82,
+        "ambiguous_count": 12,
+        "unsupported_count": 18,
+        "with_expected_faqs_count": 94
+      },
+      "retrieval": {
+        "top1_accuracy": 0.8659,
+        "top3_accuracy": 0.9878,
+        "mrr": 0.9228,
+        "category_accuracy": 0.9146
+      },
+      "confidence_and_fallback": {
+        "decision_accuracy": 0.7589,
+        "answerable_acceptance_rate": 0.7927,
+        "incorrect_answer_rate_among_accepted": 0.1077,
+        "unsupported_rejection_rate": 0.8889,
+        "unsupported_false_acceptance_rate": 0.0,
+        "unsupported_precision": 0.8,
+        "unsupported_recall": 0.8889,
+        "unsupported_f1": 0.8421,
+        "ambiguous_detection_rate": 0.3333,
+        "ambiguous_top3_overlap_rate": 0.8333
+      },
+      "latency_ms": {
+        "cold_start_ms": 14267.22,
+        "index_build_ms": 117.53,
+        "embedding_build_ms": 0.0,
+        "warm_avg_ms": 6.46,
+        "warm_median_ms": 6.14,
+        "warm_p95_ms": 10.94
+      },
+      "by_category": {
+        "Academics": {
+          "count": 9,
+          "top1_accuracy": 0.8889,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9444
+        },
+        "Administrative Services": {
+          "count": 3,
+          "top1_accuracy": 0.6667,
+          "top3_accuracy": 1.0,
+          "mrr": 0.8333
+        },
+        "Admissions": {
+          "count": 13,
+          "top1_accuracy": 0.7692,
+          "top3_accuracy": 1.0,
+          "mrr": 0.8718
+        },
+        "Campus Facilities": {
+          "count": 9,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Examinations": {
+          "count": 11,
+          "top1_accuracy": 0.9091,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9545
+        },
+        "Hostel and Transportation": {
+          "count": 7,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Library Services": {
+          "count": 5,
+          "top1_accuracy": 0.8,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9
+        },
+        "Placements": {
+          "count": 11,
+          "top1_accuracy": 0.7273,
+          "top3_accuracy": 1.0,
+          "mrr": 0.8485
+        },
+        "Scholarships": {
+          "count": 12,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Student Support": {
+          "count": 2,
+          "top1_accuracy": 0.5,
+          "top3_accuracy": 0.5,
+          "mrr": 0.5
+        }
+      },
+      "by_query_type": {
+        "ambiguous": {
+          "count": 12,
+          "decision_accuracy": 0.3333
+        },
+        "ordinary": {
+          "count": 40,
+          "decision_accuracy": 0.875,
+          "top1_accuracy": 0.85,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9167
+        },
+        "paraphrase": {
+          "count": 24,
+          "decision_accuracy": 0.5417,
+          "top1_accuracy": 0.8333,
+          "top3_accuracy": 0.9583,
+          "mrr": 0.8958
+        },
+        "spelling_abbrev": {
+          "count": 18,
+          "decision_accuracy": 0.9444,
+          "top1_accuracy": 0.9444,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9722
+        },
+        "unsupported": {
+          "count": 18,
+          "decision_accuracy": 0.8889
+        }
+      }
+    },
+    "semantic": {
+      "counts": {
+        "total_queries": 112,
+        "answerable_denominator": 82,
+        "ambiguous_count": 12,
+        "unsupported_count": 18,
+        "with_expected_faqs_count": 94
+      },
+      "retrieval": {
+        "top1_accuracy": 0.9512,
+        "top3_accuracy": 0.9878,
+        "mrr": 0.9695,
+        "category_accuracy": 0.9756
+      },
+      "confidence_and_fallback": {
+        "decision_accuracy": 0.8393,
+        "answerable_acceptance_rate": 0.9512,
+        "incorrect_answer_rate_among_accepted": 0.0385,
+        "unsupported_rejection_rate": 0.6667,
+        "unsupported_false_acceptance_rate": 0.2222,
+        "unsupported_precision": 1.0,
+        "unsupported_recall": 0.6667,
+        "unsupported_f1": 0.8,
+        "ambiguous_detection_rate": 0.3333,
+        "ambiguous_top3_overlap_rate": 1.0
+      },
+      "latency_ms": {
+        "cold_start_ms": 14267.22,
+        "index_build_ms": 117.53,
+        "embedding_build_ms": 0.0,
+        "warm_avg_ms": 24.95,
+        "warm_median_ms": 24.32,
+        "warm_p95_ms": 36.98
+      },
+      "by_category": {
+        "Academics": {
+          "count": 9,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Administrative Services": {
+          "count": 3,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Admissions": {
+          "count": 13,
+          "top1_accuracy": 0.9231,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9615
+        },
+        "Campus Facilities": {
+          "count": 9,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Examinations": {
+          "count": 11,
+          "top1_accuracy": 0.9091,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9545
+        },
+        "Hostel and Transportation": {
+          "count": 7,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Library Services": {
+          "count": 5,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Placements": {
+          "count": 11,
+          "top1_accuracy": 0.9091,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9545
+        },
+        "Scholarships": {
+          "count": 12,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Student Support": {
+          "count": 2,
+          "top1_accuracy": 0.5,
+          "top3_accuracy": 0.5,
+          "mrr": 0.5
+        }
+      },
+      "by_query_type": {
+        "ambiguous": {
+          "count": 12,
+          "decision_accuracy": 0.3333
+        },
+        "ordinary": {
+          "count": 40,
+          "decision_accuracy": 0.95,
+          "top1_accuracy": 0.925,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9625
+        },
+        "paraphrase": {
+          "count": 24,
+          "decision_accuracy": 1.0,
+          "top1_accuracy": 0.9583,
+          "top3_accuracy": 0.9583,
+          "mrr": 0.9583
+        },
+        "spelling_abbrev": {
+          "count": 18,
+          "decision_accuracy": 0.8889,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "unsupported": {
+          "count": 18,
+          "decision_accuracy": 0.6667
+        }
+      }
+    },
+    "hybrid": {
+      "counts": {
+        "total_queries": 112,
+        "answerable_denominator": 82,
+        "ambiguous_count": 12,
+        "unsupported_count": 18,
+        "with_expected_faqs_count": 94
+      },
+      "retrieval": {
+        "top1_accuracy": 0.9512,
+        "top3_accuracy": 0.9878,
+        "mrr": 0.9695,
+        "category_accuracy": 0.9634
+      },
+      "confidence_and_fallback": {
+        "decision_accuracy": 0.8482,
+        "answerable_acceptance_rate": 0.9024,
+        "incorrect_answer_rate_among_accepted": 0.0135,
+        "unsupported_rejection_rate": 0.8889,
+        "unsupported_false_acceptance_rate": 0.0556,
+        "unsupported_precision": 0.9412,
+        "unsupported_recall": 0.8889,
+        "unsupported_f1": 0.9143,
+        "ambiguous_detection_rate": 0.4167,
+        "ambiguous_top3_overlap_rate": 1.0
+      },
+      "latency_ms": {
+        "cold_start_ms": 14267.22,
+        "index_build_ms": 117.53,
+        "embedding_build_ms": 0.0,
+        "warm_avg_ms": 34.06,
+        "warm_median_ms": 33.44,
+        "warm_p95_ms": 44.81
+      },
+      "by_category": {
+        "Academics": {
+          "count": 9,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Administrative Services": {
+          "count": 3,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Admissions": {
+          "count": 13,
+          "top1_accuracy": 0.9231,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9615
+        },
+        "Campus Facilities": {
+          "count": 9,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Examinations": {
+          "count": 11,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Hostel and Transportation": {
+          "count": 7,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Library Services": {
+          "count": 5,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Placements": {
+          "count": 11,
+          "top1_accuracy": 0.8182,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9091
+        },
+        "Scholarships": {
+          "count": 12,
+          "top1_accuracy": 1.0,
+          "top3_accuracy": 1.0,
+          "mrr": 1.0
+        },
+        "Student Support": {
+          "count": 2,
+          "top1_accuracy": 0.5,
+          "top3_accuracy": 0.5,
+          "mrr": 0.5
+        }
+      },
+      "by_query_type": {
+        "ambiguous": {
+          "count": 12,
+          "decision_accuracy": 0.4167
+        },
+        "ordinary": {
+          "count": 40,
+          "decision_accuracy": 0.875,
+          "top1_accuracy": 0.95,
+          "top3_accuracy": 1.0,
+          "mrr": 0.975
+        },
+        "paraphrase": {
+          "count": 24,
+          "decision_accuracy": 0.9583,
+          "top1_accuracy": 0.9583,
+          "top3_accuracy": 0.9583,
+          "mrr": 0.9583
+        },
+        "spelling_abbrev": {
+          "count": 18,
+          "decision_accuracy": 0.8889,
+          "top1_accuracy": 0.9444,
+          "top3_accuracy": 1.0,
+          "mrr": 0.9722
+        },
+        "unsupported": {
+          "count": 18,
+          "decision_accuracy": 0.8889
+        }
+      }
+    }
+  }
+}
