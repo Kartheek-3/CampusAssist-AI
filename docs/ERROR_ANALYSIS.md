@@ -1,104 +1,43 @@
-# Error Analysis Report — CampusAssist AI
+# Error Analysis
 
-This analysis inspects **12 actual discrepancies** observed on the 112-query held-out test set (`results/predictions.csv`, Hybrid model) plus a documented TF-IDF-only failure mode. Every query, score, and outcome below comes directly from actual test execution.
+This report separates errors in the Official Test Set from the later Independent Challenge Set. The error labels and scores below are taken from the saved prediction artifacts. Likely causes are interpretations of retrieval and confidence behavior, not proven causal findings. Future improvements were not applied after observing these evaluation results.
 
-## 1. Retrieval Ranking Misses (4 of 82 Answerable Queries)
+## A. OFFICIAL TEST ERROR ANALYSIS
 
-### Case 1 — `TEST-006`: Institutional Brand Phrase Distractor
-- **Input Query**: `"What B.Tech branches are offered at Horizon Institute?"`
-- **Expected Outcome**: `confident` -> `ADM-011` (*"Which undergraduate engineering branches are offered at the college?"*)
-- **Actual Outcome**: `confident` -> `SCH-001` (*"What scholarships are available at Horizon Institute of Technology?"*), `ADM-011` ranked #2 (`score = 0.5965`, `margin = 0.0847`)
-- **Root Cause**: Only a handful of FAQs include the full college name `"Horizon Institute"` in the canonical question text (`SCH-001` does, `ADM-011` says `"at the college"`). Both TF-IDF IDF weighting and Sentence Transformer token matching rewarded `"Horizon Institute"` more strongly than `"B.Tech branches"`.
-- **Proposed Improvement**: Strip/normalize institutional boilerplate (`"horizon institute of technology"`, `"college"`) during preprocessing or stop-word filtering, or add `"Horizon Institute"` uniformly to domain stop-words for lexical scoring.
-- **Status**: Proposed for v2 (not retroactively patched onto test failures to preserve held-out evaluation integrity).
+The Official Test Set has 112 queries: 82 answerable, 12 ambiguous, and 18 unsupported. Hybrid's Decision Accuracy was 84.82%. The predictions show 17 decision-label mismatches; in addition, one query had the expected confident state but the wrong Top-1 FAQ. Four of 82 answerable queries missed Top-1 retrieval: TEST-006, TEST-016, TEST-046, and TEST-071.
 
-### Case 2 — `TEST-016`: Portal Registration vs. Placement Timeline Overlap
-- **Input Query**: `"In what month do final year campus placement drives start?"`
-- **Expected Outcome**: `confident` -> `PLC-003` (*"When does the campus placement season begin?"*)
-- **Actual Outcome**: `ambiguous` (`PLC-008` #1 vs `PLC-003` #2, `score = 0.6809`, `margin = 0.0357`)
-- **Root Cause**: `PLC-008` mentions `"register for campus placement drives"` and `"June prior to Semester 7"`, while `PLC-003` mentions `"August (Semester 7)"`. Because `margin = 0.0357 < 0.05`, the confidence gate safely abstained into clarification with `PLC-003` shown at #2.
-- **Proposed Improvement**: Add explicit month/timeline wording to `PLC-003` alternative questions (`"Which month do placements start?"`).
-- **Status**: Proposed.
+### Representative cases
 
-### Case 3 — `TEST-046`: Cross-Category Semantic Overlap (Exam Illness vs. Competition Duty Leave)
-- **Input Query**: `"What happens if a student misses an exam due to representing the college in a tournament?"`
-- **Expected Outcome**: `confident` -> `SUP-007` (*"How do students apply for travel or event duty leave for competitions?"*)
-- **Actual Outcome**: `ambiguous` (`EXM-008` #1 vs `PLC-013` #2, `score = 0.5441`, `margin = 0.0288`)
-- **Root Cause**: `EXM-008`'s answer explicitly discusses *"missing a mid-semester exam due to ... official inter-university representation"*, which sits semantically closer to `"misses an exam"` than `SUP-007` (*"duty leave for competitions"*).
-- **Proposed Improvement**: Index concise answer summaries or cross-link `EXM-008` and `SUP-007` in KB alternatives.
-- **Status**: Proposed.
+**TEST-006 — Wrong FAQ accepted.** The expected FAQ is ADM-011 (engineering branches), but Hybrid confidently selected SCH-001 (scholarships). The score was 0.5965 with a 0.0847 margin, so the confidence layer accepted the result. The shared institutional wording in the query and scholarship FAQ is a plausible source of lexical or semantic confusion. A future change could review question variants and assess institution-name wording using new development data.
 
-### Case 4 — `TEST-071`: Abbreviation + Keyword Dominance (`summer internship` vs `PPO`)
-- **Input Query**: `"Can I get a ppo from summer internshp?"`
-- **Expected Outcome**: `confident` -> `PLC-007` (*"How does the placement cell support internships and Pre-Placement Offers (PPOs)?"*)
-- **Actual Outcome**: `ambiguous` (`ACA-009` #1 vs `PLC-007` #2, `score = 0.5480`, `margin = 0.0136`)
-- **Root Cause**: Spell corrector accurately fixed `internshp -> internship`, but `"ppo"` was not expanded to `"pre placement offer"` in `ABBREVIATION_MAP`, leaving `ACA-009` (*"summer industrial internship"*) ahead by `0.0136`. The margin gate prevented a wrong confident answer and surfaced `PLC-007` at #2.
-- **Proposed Improvement**: Add `"ppo": "pre placement offer"` to `ABBREVIATION_MAP` in `src/preprocessing.py`.
-- **Status**: Proposed (verified root cause directly from preprocessing inspection).
+**TEST-001 — Correct FAQ, ambiguous response.** ADM-001 was Top-1 at 0.6636, but the margin was 0.0305, below Hybrid's 0.05 minimum. The system therefore asked for clarification despite retrieving the expected FAQ. This is a confidence-threshold abstention, not a Top-1 retrieval error. Any future confidence calibration would need development-only evidence.
 
----
+**TEST-016 — Similar placement FAQs.** The expected answer is PLC-003, but PLC-008 (placement-drive registration) ranked first; PLC-003 was second. The score was 0.6809 and margin 0.0357, producing an ambiguous response. Shared “placement drive” and timing concepts plausibly explain the close ranking. Future work could improve distinctions between recruitment timelines and drive registration, then validate on new held-out data.
 
-## 2. Unsupported & Out-of-Scope Discrepancies (2 of 18 Unsupported Queries)
+**TEST-046 — Exam absence versus competition duty.** The expected FAQ is SUP-007 about event-duty leave, but EXM-008 ranked first for a query about missing an exam to represent the college at a tournament. The overlapping exam-absence context likely favored EXM-008; the result was classified ambiguous rather than confident. Future work could clarify cross-topic FAQ formulations using development examples.
 
-### Case 5 — `TEST-110`: Transactional Action Request Mistaken for Policy Question
-- **Input Query**: `"Can you pay my semester tuition fee from my bank account?"`
-- **Expected Outcome**: `unsupported`
-- **Actual Outcome**: `confident` -> `ADM-008` (`score = 0.6346`, `margin = 0.1184`)
-- **Root Cause**: Strong topical overlap on `"pay"`, `"semester"`, `"tuition"`, `"fee"` with `ADM-008` (*"Can admission fees be paid in semester installments?"*). A static cosine retriever cannot distinguish *informational policy queries* from *imperative account-action requests* (`"pay ... from my bank account"`).
-- **Proposed Improvement**: Add a lightweight intent/action-verb classifier detecting personal imperative actions (`"pay my"`, `"approve my"`, `"reset my"`, `"check my balance"`) before retrieval.
-- **Status**: Proposed for v2.
+**TEST-071 — PPO abbreviation and internship wording.** PLC-007 is expected, but ACA-009 ranked first and PLC-007 second. Hybrid returned ambiguous with score 0.5480 and margin 0.0136. “Summer internship” overlaps both topics, and PPO is not listed in the current abbreviation map. A future development-only study could evaluate abbreviation coverage without changing this frozen evaluation.
 
-### Case 6 — `TEST-103`: Unanswerable Institutional Fact Overlapping Domain Topic
-- **Input Query**: `"How much did the college pay for electricity last month?"`
-- **Expected Outcome**: `unsupported`
-- **Actual Outcome**: `ambiguous` (`CAM-017` solar/electricity at `score = 0.5202`, `margin = 0.0632`)
-- **Root Cause**: `CAM-017` mentions `"college electricity"` and `"power backup"`, pushing similarity slightly above the `0.46` ambiguous floor (`0.5202`), though safely below the `0.54` confident cutoff.
-- **Proposed Improvement**: Add numeric/temporal factual-lookup guard (`"last month"`, `"exact bill"`) or slightly raise `ambiguous_min_score` to `0.525` if recall trade-off permits.
-- **Status**: Proposed.
+**TEST-084 — Ambiguous query accepted confidently.** The expected state is ambiguous across exam-result and revaluation FAQs. Hybrid confidently selected EXM-007 at 0.6376 with a 0.2164 margin. The strong lead of one FAQ over the alternatives caused the confidence rule to answer, although the query label expects broader clarification. This illustrates that score margin alone does not guarantee that a broad query is unambiguous.
 
----
+**TEST-090 — Ambiguous query rejected as unsupported.** PLC-016 ranked first at 0.4447, below the Hybrid ambiguous minimum of 0.46. The system abstained instead of asking which club/hackathon topic the user meant. A future improvement could distinguish low-evidence ambiguity from out-of-scope requests using independently labeled development examples.
 
-## 3. Confidence Margin & Ambiguity Boundary Cases (6 Representative Cases)
+**TEST-103 and TEST-110 — Unsupported queries near or above the domain boundary.** TEST-103 received an ambiguous match to CAM-017 (campus power and sustainability) at 0.5202. TEST-110 was confidently matched to ADM-008 (installment fees) at 0.6346, even though it requested a transaction: paying the user's fee from a bank account. The first overlaps a stored campus topic; the second resembles a stored fee-policy question while requesting an action the system cannot perform. Future work could evaluate temporal-fact and transactional-intent distinctions on new labeled data.
 
-### Case 7 — `TEST-001`: Broad Query With Narrow Top-2 Margin
-- **Input Query**: `"How can I apply for admission?"`
-- **Expected Outcome**: `confident` -> `ADM-001`
-- **Actual Outcome**: `ambiguous` (`ADM-001` #1 at `0.6636`, `ADM-013` #2 at `0.6332`, `margin = 0.0305 < 0.05`)
-- **Root Cause**: Because `ADM-001` (B.Tech), `ADM-013` (International/NRI), and `ADM-006` (M.Tech) all describe admission application steps, the `min_margin = 0.05` rule conservatively asked for clarification rather than assuming B.Tech.
-- **Proposed Improvement**: Lower `high_confidence_bypass` from `0.85` to `0.70` when top-2 share the same category and the canonical FAQ is the primary general entry, or tighten `min_margin` to `0.03`.
+## B. INDEPENDENT CHALLENGE ERROR ANALYSIS
 
-### Case 8 — `TEST-004`: M.Tech vs. B.Tech Eligibility Margin
-- **Input Query**: `"What are the eligibility requirements for M.Tech admission?"`
-- **Expected Outcome**: `confident` -> `ADM-006`
-- **Actual Outcome**: `ambiguous` (`ADM-006` #1 at `0.7428`, `ADM-002` #2 at `0.7081`, `margin = 0.0347 < 0.05`)
-- **Root Cause**: `ADM-002` (*"B.Tech eligibility"*) and `ADM-006` (*"M.Tech admission"*) share strong embedding similarity on `"eligibility requirements admission"`, keeping the margin at `0.0347` even though `ADM-006` scored a strong `0.7428`.
-- **Proposed Improvement**: Adjust high-confidence margin bypass from `0.85` to `0.72` on dev tuning.
+The challenge configuration remained frozen at 0.3 lexical / 0.7 semantic weights and the configured thresholds. Hybrid had Top-3 Accuracy of 95.83%, Decision Accuracy of 50.00%, Unsupported Rejection of 100%, and Incorrect Answer Rate among accepted answerable queries of 0%. It correctly handled 2 of 8 ambiguous queries.
 
-### Case 9 — `TEST-028`: Result Declaration Timing Query
-- **Input Query**: `"How long after exams are semester results declared on ERP?"`
-- **Expected Outcome**: `confident` -> `EXM-007`
-- **Actual Outcome**: `ambiguous` (`EXM-007` #1 at `0.5568`, `EXM-001` #2, `margin = 0.0399 < 0.05`)
-- **Root Cause**: `"semester"` and `"exams"` overlap with `EXM-001` (*"When are semester examinations held?"*), narrowing the margin slightly below `0.05`.
+The error artifact, results/challenge/hybrid_error_analysis.csv, contains 20 incorrect Hybrid outcomes with expected and predicted states, FAQ IDs, Top-1 and Top-2 scores, margin, and a likely-reason category. Important patterns include:
 
-### Case 10 — `TEST-081`: Telegraphic Abbreviation Query Margin
-- **Input Query**: `"bus pass fee for day scholr trans"`
-- **Expected Outcome**: `confident` -> `HST-008`
-- **Actual Outcome**: `ambiguous` (`HST-008` #1 at `0.6437`, `HST-007` #2, `margin = 0.0105`)
-- **Root Cause**: `HST-007` (*"college bus for day scholars"*) and `HST-008` (*"bus pass and transport fee"*) are tightly coupled; `scholr` (edit distance 2 from `scholar` but also close to `school`?) remained uncorrected or `trans -> transportation` boosted `HST-007` nearly equal to `HST-008`.
+- **Expected FAQ retrieved but rejected:** CH-007 ranked expected FAQ PLC-014 first at 0.4246, below the 0.46 ambiguous minimum, so the result was unsupported. CH-011 (SCH-018), CH-012 (EXM-010), CH-014 (CAM-014), and CH-018 (HST-013) show the same broad pattern: expected FAQ at Top-1 but below the confidence floor.
+- **Retrieval confusion:** CH-021 expected SUP-012 (student travel grant) but ranked CAM-012 first at 0.4011 and rejected the query. CH-003 ranked ACA-016 above the expected ACA-002. These are plausible semantic/lexical confusions, not proof of a single component failure.
+- **Ambiguous treated as unsupported:** CH-026 expected ambiguity across tuition, hostel, and transport costs but was rejected, with ADM-007 first at 0.3949. CH-025, CH-027, CH-028, and CH-031 were also rejected instead of clarified.
+- **Ambiguous incorrectly accepted:** CH-030 expected ambiguity among travel/transport support options but was confidently matched to PLC-018 at 0.5673, with a 0.1021 margin.
+- **Spelling/abbreviation difficulty:** Three of the four typo/abbreviation queries were incorrect for Hybrid. CH-022 expected SUP-009 but ranked CAM-016 first; the expected FAQ appeared second, yet the top score of 0.4253 remained below the 0.46 floor. CH-021's misspelled “journy” query did not retrieve SUP-012 in its Top-3. CH-023 retrieved HST-011 at Top-1 but rejected it at 0.3616.
 
-### Case 11 — `TEST-083`: Broad Overview Query Matched Directly to Overview FAQ
-- **Input Query**: `"Tell me about scholarships."`
-- **Expected Outcome**: `ambiguous` (`SCH-001|SCH-002|SCH-003`)
-- **Actual Outcome**: `confident` -> `SCH-001` (`score = 0.6260`, `margin = 0.0555 >= 0.05`)
-- **Root Cause**: `SCH-001` is specifically titled *"Overview of college scholarship programs"*, so the model rightly separated the overview FAQ from specific merit/need-based tracks (`SCH-002`, `SCH-003`) by `0.0555`.
+These examples explain why high Top-3 retrieval (95.83%) coexists with lower decision accuracy and answer acceptance. The confidence gate avoided incorrect accepted answers on the answerable challenge subset, but it also rejected many queries with relevant FAQs. Semantic alone scored higher than Hybrid on several challenge metrics; the configuration was not switched because doing so after inspecting challenge outcomes would make this set a model-selection set.
 
-### Case 12 — `TEST-090`: Multi-Topic Underspecified Query Falling Below Floor
-- **Input Query**: `"How do clubs and hackathons work?"`
-- **Expected Outcome**: `ambiguous` (`PLC-016|CAM-008|CAM-012|SUP-011`)
-- **Actual Outcome**: `unsupported` (`PLC-016` #1 at `0.4447 < 0.46`)
-- **Root Cause**: Combining two distinct topics (`clubs` in `CAM-012` and `hackathons` in `PLC-016`) diluted single-FAQ cosine similarity just below the `0.46` ambiguous threshold (`0.4447`).
+### Possible future work (not applied)
 
----
-
-## 4. Documented TF-IDF-Only Mode Limitation (Observed During Offline Testing)
-When running in explicit TF-IDF-only mode (`enable_semantic=False`), `"Book me a flight ticket."` scored `0.3563` against `EXM-004` (*"hall ticket"*) because `"ticket"` is a rare token appearing in only one KB entry (high IDF) and `"book"` matches library FAQs. Under **Hybrid retrieval**, semantic mismatch (`all-MiniLM-L6-v2` recognizes `"flight ticket"` is unrelated to `"hall ticket"`) drops the fused score to `0.3202 < 0.46`, cleanly returning `unsupported`. This empirically confirms why Hybrid retrieval is necessary over pure TF-IDF.
+A future cycle could collect additional human-reviewed challenge examples, clarify ambiguous labels with domain reviewers, and study confidence calibration and shorthand handling using a fresh development set. A new untouched evaluation set would then be needed for final reporting. None of these changes were applied to the implementation or configuration after this evaluation.

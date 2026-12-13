@@ -1,32 +1,62 @@
-# Dataset Documentation — CampusAssist AI
+# Data and Evaluation Files
 
-## 1. Fictional Demonstration College Notice
-All entries in `knowledge_base.json` represent a clearly labelled fictional demonstration institution:
-**Horizon Institute of Technology (Fictional Demo College)**.
-No real university's placement statistics, fees, dates, or institutional policies are claimed as verified facts (`verification_status: "fictional_demo"`).
+## Fictional Demonstration Content
 
-## 2. Knowledge Base (`data/knowledge_base.json`)
-- **Total entries**: 160 distinct FAQ entries.
-- **Categories (10)**:
-  - Mandatory 6 (per `Vidhya_BTech_Assignment.pdf`): `Admissions` (18), `Academics` (18), `Placements` (18), `Scholarships` (18), `Examinations` (18), `Campus Facilities` (18).
-  - Extended 4: `Library Services` (13), `Hostel and Transportation` (13), `Student Support` (13), `Administrative Services` (13).
-- **Schema per entry**:
-  - `faq_id`: Unique identifier (`ADM-001`, etc.)
-  - `question`: Canonical question
-  - `answer`: Authoritative demo answer
-  - `category`: One of the 10 validated categories
-  - `alternative_questions`: List of alternative wording formulations
-  - `tags`: Lowercase topical tags
-  - `source_reference`: Fictional policy/handbook section reference
-  - `verification_status`: `fictional_demo` | `verified_official` | `needs_review`
+knowledge_base.json describes Horizon Institute of Technology, a fictional demonstration college. Its answers, policies, fees, dates, contacts, and source references are project data, not verified real institutional information.
 
-## 3. Sample Knowledge Base Extension (`data/sample_kb_extension.json`)
-Demonstrates adding a new FAQ (`CAM-901`) and rebuilding indices without altering any code under `src/` or `app.py`.
+## Knowledge Base
 
-## 4. Evaluation Splits (`development_queries.csv` & `test_queries.csv`)
-- **Development Split (`data/development_queries.csv`)**: 60 queries used strictly for tuning hybrid weights, preprocessing rules, and confidence thresholds.
-- **Held-Out Test Split (`data/test_queries.csv`)**: 112 queries reserved exclusively for final evaluation reporting.
-- **Total Evaluation Queries**: 172 queries (exceeding the official minimum of 30).
-- **Query Types**: `ordinary`, `paraphrase`, `spelling_abbrev`, `ambiguous`, and `unsupported` (including both non-college out-of-domain queries and college-looking unsupported/prompt-injection queries).
-- **Leakage Prevention**: Verified programmatically via `scripts/validate_data.py` so zero canonical KB questions appear in either split and zero queries overlap between `development_queries.csv` and `test_queries.csv`.
-- **Construction Limitation & User Extension**: Because these queries were manually/AI-assisted authored alongside the fictional KB, students/reviewers can append independent queries to `test_queries.csv` (matching the CSV schema) and re-run `scripts/validate_data.py` and `scripts/run_evaluation.py` to verify generalization on unseen human questions.
+knowledge_base.json contains 160 FAQs across ten categories:
+
+| Category | Entries |
+|---|---:|
+| Admissions | 18 |
+| Academics | 18 |
+| Placements | 18 |
+| Scholarships | 18 |
+| Examinations | 18 |
+| Campus Facilities | 18 |
+| Library Services | 13 |
+| Hostel and Transportation | 13 |
+| Student Support | 13 |
+| Administrative Services | 13 |
+
+Each entry includes faq_id, question, answer, category, alternative_questions, tags, source_reference, and verification_status. The first six categories meet the assignment category list; the additional categories broaden the demonstration scope. New entries can be validated and added in the Knowledge Base Explorer, or supplied in JSON using the same schema.
+
+## Query CSV Schema
+
+The evaluation CSV files use these fields:
+
+- query_id
+- query_text
+- query_type
+- expected_decision
+- expected_faq_ids
+- expected_category
+- split
+
+Multiple expected FAQ IDs are separated with a vertical bar. Unsupported queries have blank expected FAQ IDs and category. Ambiguous queries can identify multiple plausible FAQs; their expected category is blank when the alternatives span categories.
+
+## Development Set
+
+development_queries.csv contains 60 queries. It is used for development-only hybrid weight tuning, per-strategy confidence threshold tuning, and default strategy selection. It is not the final test set.
+
+## Official Test Set
+
+test_queries.csv contains 112 queries and is used for final evaluation reporting after development configuration and model selection are frozen. It did not select the default strategy. The development and Official Test queries were authored alongside the project knowledge base, so the Official Test Set is held out for project evaluation but is not an external human benchmark.
+
+## Independent Challenge Set
+
+independent_challenge_queries.csv contains 40 additional queries: 20 ordinary answerable paraphrases, 4 additional typo/abbreviation answerable queries, 8 ambiguous queries, and 8 unsupported queries. It covers the six required assignment categories plus other college-helpdesk areas.
+
+This Independent Challenge Set was evaluated after configuration freeze. Its runner evaluates TF-IDF, Semantic, and Hybrid without tuning or model selection and writes results under results/challenge/. The set is an additional robustness evaluation, not a standardized external benchmark.
+
+The normalized overlap audit found 0 exact matches against KB question formulations, 0 against development queries, 0 against Official Test queries, and 0 duplicate challenge queries. It applied NFKC normalization, lowercasing, punctuation removal, and whitespace collapse before exact matching and Python SequenceMatcher comparison. The highest measured similarity was approximately 0.537, below the 0.82 high-similarity flag threshold. This text-similarity screen does not establish that the set is fully independent of the project authoring process.
+
+## Sample Extension
+
+sample_kb_extension.json demonstrates an additional fictional Campus Facilities FAQ. It does not change the active knowledge base unless added explicitly.
+
+## Embedding Cache
+
+.cache/ stores generated semantic embeddings and associated metadata. Entries are derived cache artifacts, not source data. Cache validity depends on the KB content, preprocessing signature, and model name; stale entries are rebuilt by the semantic retriever. The cache can be recreated when needed.

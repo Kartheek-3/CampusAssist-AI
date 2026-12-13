@@ -218,6 +218,12 @@ def page_kb_explorer(assistant: HelpdeskAssistant) -> None:
     m3.metric("Mandatory 6 Covered", f"{len(report.mandatory_categories_present)}/6")
     m4.metric("KB Hash", report.content_hash[:10])
 
+    source_path = kb.source_path or assistant.config.knowledge_base_path
+    try:
+        source_display = source_path.relative_to(assistant.config.project_root).as_posix()
+    except ValueError:
+        source_display = "configured knowledge base"
+
     col_reload, col_status = st.columns([1, 3])
     with col_reload:
         if st.button("Reload KB & Rebuild Indices", type="primary"):
@@ -226,7 +232,7 @@ def page_kb_explorer(assistant: HelpdeskAssistant) -> None:
             st.rerun()
     with col_status:
         st.caption(
-            f"Source file: `{assistant.kb.source_path}` | All entries tagged `{list(report.verification_counts.keys())}`."
+            f"Source file: `{source_display}` | All entries tagged `{list(report.verification_counts.keys())}`."
         )
 
     cat_df = pd.DataFrame(
@@ -496,19 +502,24 @@ def main() -> None:
 
         st.divider()
         st.subheader("Retrieval Settings")
-        strategy_options = ["hybrid", "semantic", "tfidf"]
+        semantic_available = assistant.hybrid.semantic_available
+        strategy_options = ["hybrid", "semantic", "tfidf"] if semantic_available else ["tfidf"]
+        default_strategy = assistant.config.default_strategy if semantic_available else "tfidf"
         default_idx = (
-            strategy_options.index(assistant.config.default_strategy)
-            if assistant.config.default_strategy in strategy_options
+            strategy_options.index(default_strategy)
+            if default_strategy in strategy_options
             else 0
         )
         selected_strategy = st.selectbox("Retrieval Strategy", strategy_options, index=default_idx)
 
-        if assistant.hybrid.semantic_available:
+        if semantic_available:
             st.success(f"Semantic model ready:\n`{assistant.config.semantic_model_name}`")
         else:
             err = assistant.semantic.load_error if assistant.semantic else "disabled"
-            st.error(f"Semantic model unavailable ({err}). Explicit TF-IDF-only mode active.")
+            st.error(
+                f"Semantic model unavailable ({err}). Semantic and hybrid choices are disabled; "
+                "TF-IDF-only mode is active."
+            )
 
         st.caption(
             f"KB size: {len(assistant.kb)} FAQs | Cold start: {assistant.cold_start_ms:.0f} ms"

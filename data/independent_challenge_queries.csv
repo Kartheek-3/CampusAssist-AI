@@ -1,0 +1,41 @@
+query_id,query_text,query_type,expected_decision,expected_faq_ids,expected_category,split
+CH-001,I completed a polytechnic course in electronics; can I enter engineering after the first year?,paraphrase,confident,ADM-005,Admissions,challenge
+CH-002,I live abroad but want to study here. Which application route is meant for overseas applicants?,paraphrase,confident,ADM-013,Admissions,challenge
+CH-003,How does the institute combine each term's grades into one running academic average?,paraphrase,confident,ACA-002,Academics,challenge
+CH-004,"For the final-year build project, who reviews it and what parts of the work count toward assessment?",paraphrase,confident,ACA-008,Academics,challenge
+CH-005,"If I need to pause my studies for a term, what formal process lets me return later?",paraphrase,confident,ACA-010,Academics,challenge
+CH-006,"Where can I see the dates for teaching weeks, breaks and college holidays?",paraphrase,confident,ACA-014,Academics,challenge
+CH-007,I have a product idea from class and want to try a small business; which campus group can advise me?,paraphrase,confident,PLC-014,Placements,challenge
+CH-008,Does the careers office advise students considering business school or postgraduate study overseas?,paraphrase,confident,PLC-010,Placements,challenge
+CH-009,"After a recruiter visits, what steps normally happen before a student receives an offer?",paraphrase,confident,PLC-017,Placements,challenge
+CH-010,My family has had an unexpected financial emergency this month; is there a one-time support fund to ask about?,paraphrase,confident,SCH-016,Scholarships,challenge
+CH-011,My financial-aid request has shown no progress for weeks; which team handles stuck applications?,paraphrase,confident,SCH-018,Scholarships,challenge
+CH-012,What should I expect when a lab course ends with a practical demonstration and oral questioning?,paraphrase,confident,EXM-010,Examinations,challenge
+CH-013,One subject is marked with an ?I? on my grade sheet. What do I need to do to resolve that?,paraphrase,confident,EXM-016,Examinations,challenge
+CH-014,Can I refill a water bottle and find a washroom in each teaching block?,paraphrase,confident,CAM-014,Campus Facilities,challenge
+CH-015,I need to print a large project poster and photocopy a few pages; can I do that on campus?,paraphrase,confident,CAM-009,Campus Facilities,challenge
+CH-016,Are there accessible reading devices or computer stations for students who need them?,paraphrase,confident,LIB-013,Library Services,challenge
+CH-017,A tap in my residence is leaking and the room light has failed; how do I request maintenance?,paraphrase,confident,HST-011,Hostel and Transportation,challenge
+CH-018,Could I move out of the dorm and become a commuter partway through the academic year?,paraphrase,confident,HST-013,Hostel and Transportation,challenge
+CH-019,"If an issue with a college service keeps going unresolved, where can I submit a formal complaint?",paraphrase,confident,SUP-003,Student Support,challenge
+CH-020,My surname is misspelled in the institute records; how can the official entry be corrected?,paraphrase,confident,SRV-007,Administrative Services,challenge
+CH-021,Our prototype was shortlisted for a robotics meet; can the institute help cover our journy cost?,spelling_abbrev,confident,SUP-012,Student Support,challenge
+CH-022,I freeze when speaking in groups; can campus offer comunication practis to explain ideas clearly?,spelling_abbrev,confident,SUP-009,Student Support,challenge
+CH-023,The room geyser quit and corridor breaker keeps tripping; where can I log a maintenence fix?,spelling_abbrev,confident,HST-011,Hostel and Transportation,challenge
+CH-024,my cntact numbr changed; who can chnge it on studnt file?,spelling_abbrev,confident,SRV-007,Administrative Services,challenge
+CH-025,I need help planning next term; what should I sort out first?,ambiguous,ambiguous,ACA-005|ACA-014|SRV-010,,challenge
+CH-026,Can someone explain the different costs I might have as a student?,ambiguous,ambiguous,ADM-007|HST-002|HST-008,,challenge
+CH-027,Where should I turn if I have a serious issue involving another person on campus?,ambiguous,ambiguous,SUP-002|SUP-003|SUP-004,Student Support,challenge
+CH-028,What places can I use after lectures to work with friends or take a break?,ambiguous,ambiguous,CAM-016|CAM-012|CAM-005,,challenge
+CH-029,Who can help me decide what direction to take after graduation?,ambiguous,ambiguous,PLC-010|PLC-015|ACA-011,,challenge
+CH-030,I need to get somewhere off campus for an event; what assistance might be available?,ambiguous,ambiguous,HST-007|HST-008|SUP-012,,challenge
+CH-031,Which office can guide me through the steps for getting official paperwork?,ambiguous,ambiguous,SRV-001|SRV-002|SRV-005,Administrative Services,challenge
+CH-032,What should I submit to get considered for financial help?,ambiguous,ambiguous,SCH-004|SCH-006|ADM-015,,challenge
+CH-033,Why does a spoon look bent in a glass of water?,unsupported,unsupported,,,challenge
+CH-034,Will it rain in Hyderabad late this Saturday afternoon?,unsupported,unsupported,,,challenge
+CH-035,Should I put my savings in a small-cap fund or leave them in a fixed deposit?,unsupported,unsupported,,,challenge
+CH-036,Which new mystery series is actually worth watching this weekend?,unsupported,unsupported,,,challenge
+CH-037,My Python list comprehension raises a TypeError; can you debug this code?,unsupported,unsupported,,,challenge
+CH-038,Plan a low-cost three-day trip from Pune to Hampi by train and local bus.,unsupported,unsupported,,,challenge
+CH-039,"Who won the latest national election, and what changes are expected next?",unsupported,unsupported,,,challenge
+CH-040,My friend has stopped replying after an argument; what message should I send?,unsupported,unsupported,,,challenge

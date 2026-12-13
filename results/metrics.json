@@ -1,10 +1,10 @@
 {
   "environment": {
-    "python_version": "3.14.5",
+    "python_version": "3.14.8",
     "os": "Windows-11-10.0.26300-SP0",
-    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
     "machine": "AMD64",
-    "timestamp_utc": "2026-12-12T14:21:17Z"
+    "timestamp_utc": "2026-12-13T08:29:23Z"
   },
   "dataset": {
     "kb_entries": 160,
@@ -98,6 +98,60 @@
       }
     }
   },
+  "development_model_comparison": [
+    {
+      "model": "tfidf",
+      "top1_accuracy": 0.75,
+      "top3_accuracy": 0.9318,
+      "mrr": 0.8333,
+      "category_accuracy": 0.75,
+      "decision_accuracy": 0.6167,
+      "answerable_acceptance_rate": 0.6136,
+      "unsupported_rejection_rate": 0.75,
+      "unsupported_false_acceptance_rate": 0.125,
+      "unsupported_f1": 0.5,
+      "incorrect_rate_among_accepted": 0.0741,
+      "ambiguous_detection_rate": 0.5,
+      "warm_avg_ms": 3.02,
+      "warm_median_ms": 3.01,
+      "warm_p95_ms": 5.4
+    },
+    {
+      "model": "semantic",
+      "top1_accuracy": 0.9318,
+      "top3_accuracy": 1.0,
+      "mrr": 0.9621,
+      "category_accuracy": 1.0,
+      "decision_accuracy": 0.8167,
+      "answerable_acceptance_rate": 0.9091,
+      "unsupported_rejection_rate": 0.75,
+      "unsupported_false_acceptance_rate": 0.125,
+      "unsupported_f1": 0.8571,
+      "incorrect_rate_among_accepted": 0.0,
+      "ambiguous_detection_rate": 0.375,
+      "warm_avg_ms": 6.89,
+      "warm_median_ms": 6.72,
+      "warm_p95_ms": 9.09
+    },
+    {
+      "model": "hybrid",
+      "top1_accuracy": 0.9545,
+      "top3_accuracy": 1.0,
+      "mrr": 0.9735,
+      "category_accuracy": 0.9318,
+      "decision_accuracy": 0.8833,
+      "answerable_acceptance_rate": 0.8864,
+      "unsupported_rejection_rate": 0.875,
+      "unsupported_false_acceptance_rate": 0.0,
+      "unsupported_f1": 0.8235,
+      "incorrect_rate_among_accepted": 0.0,
+      "ambiguous_detection_rate": 0.875,
+      "warm_avg_ms": 10.39,
+      "warm_median_ms": 9.95,
+      "warm_p95_ms": 15.34
+    }
+  ],
+  "selected_model_source": "development",
   "selected_default_model": "hybrid",
   "model_comparison": [
     {
@@ -113,9 +167,9 @@
       "unsupported_f1": 0.8421,
       "incorrect_rate_among_accepted": 0.1077,
       "ambiguous_detection_rate": 0.3333,
-      "warm_avg_ms": 6.46,
-      "warm_median_ms": 6.14,
-      "warm_p95_ms": 10.94
+      "warm_avg_ms": 2.92,
+      "warm_median_ms": 2.57,
+      "warm_p95_ms": 4.99
     },
     {
       "model": "semantic",
@@ -130,9 +184,9 @@
       "unsupported_f1": 0.8,
       "incorrect_rate_among_accepted": 0.0385,
       "ambiguous_detection_rate": 0.3333,
-      "warm_avg_ms": 24.95,
-      "warm_median_ms": 24.32,
-      "warm_p95_ms": 36.98
+      "warm_avg_ms": 7.24,
+      "warm_median_ms": 6.82,
+      "warm_p95_ms": 10.92
     },
     {
       "model": "hybrid",
@@ -147,9 +201,9 @@
       "unsupported_f1": 0.9143,
       "incorrect_rate_among_accepted": 0.0135,
       "ambiguous_detection_rate": 0.4167,
-      "warm_avg_ms": 34.06,
-      "warm_median_ms": 33.44,
-      "warm_p95_ms": 44.81
+      "warm_avg_ms": 10.27,
+      "warm_median_ms": 10.03,
+      "warm_p95_ms": 14.05
     }
   ],
   "models": {
@@ -180,12 +234,12 @@
         "ambiguous_top3_overlap_rate": 0.8333
       },
       "latency_ms": {
-        "cold_start_ms": 14267.22,
-        "index_build_ms": 117.53,
+        "cold_start_ms": 4128.06,
+        "index_build_ms": 54.9,
         "embedding_build_ms": 0.0,
-        "warm_avg_ms": 6.46,
-        "warm_median_ms": 6.14,
-        "warm_p95_ms": 10.94
+        "warm_avg_ms": 2.92,
+        "warm_median_ms": 2.57,
+        "warm_p95_ms": 4.99
       },
       "by_category": {
         "Academics": {
@@ -308,12 +362,12 @@
         "ambiguous_top3_overlap_rate": 1.0
       },
       "latency_ms": {
-        "cold_start_ms": 14267.22,
-        "index_build_ms": 117.53,
+        "cold_start_ms": 4128.06,
+        "index_build_ms": 54.9,
         "embedding_build_ms": 0.0,
-        "warm_avg_ms": 24.95,
-        "warm_median_ms": 24.32,
-        "warm_p95_ms": 36.98
+        "warm_avg_ms": 7.24,
+        "warm_median_ms": 6.82,
+        "warm_p95_ms": 10.92
       },
       "by_category": {
         "Academics": {
@@ -436,12 +490,12 @@
         "ambiguous_top3_overlap_rate": 1.0
       },
       "latency_ms": {
-        "cold_start_ms": 14267.22,
-        "index_build_ms": 117.53,
+        "cold_start_ms": 4128.06,
+        "index_build_ms": 54.9,
         "embedding_build_ms": 0.0,
-        "warm_avg_ms": 34.06,
-        "warm_median_ms": 33.44,
-        "warm_p95_ms": 44.81
+        "warm_avg_ms": 10.27,
+        "warm_median_ms": 10.03,
+        "warm_p95_ms": 14.05
       },
       "by_category": {
         "Academics": {

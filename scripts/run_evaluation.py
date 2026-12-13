@@ -110,26 +110,45 @@ def _save_figures(comparison: list[dict], best_metrics: dict, figures_dir: Path)
     plt.close(fig)
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description="Evaluate CampusAssist AI retrieval models.")
-    parser.add_argument(
-        "--apply-tuned-config",
-        action="store_true",
-        help="Write dev-tuned weights/thresholds and evidence-selected default strategy to config/settings.json.",
+def _comparison_row(model: str, metrics: dict) -> dict:
+    """Flatten metrics used to compare strategies without changing the ranking objective."""
+    return {
+        "model": model,
+        "top1_accuracy": metrics["retrieval"]["top1_accuracy"],
+        "top3_accuracy": metrics["retrieval"]["top3_accuracy"],
+        "mrr": metrics["retrieval"]["mrr"],
+        "category_accuracy": metrics["retrieval"]["category_accuracy"],
+        "decision_accuracy": metrics["confidence_and_fallback"]["decision_accuracy"],
+        "answerable_acceptance_rate": metrics["confidence_and_fallback"]["answerable_acceptance_rate"],
+        "unsupported_rejection_rate": metrics["confidence_and_fallback"]["unsupported_rejection_rate"],
+        "unsupported_false_acceptance_rate": metrics["confidence_and_fallback"]["unsupported_false_acceptance_rate"],
+        "unsupported_f1": metrics["confidence_and_fallback"]["unsupported_f1"],
+        "incorrect_rate_among_accepted": metrics["confidence_and_fallback"]["incorrect_answer_rate_among_accepted"],
+        "ambiguous_detection_rate": metrics["confidence_and_fallback"]["ambiguous_detection_rate"],
+        "warm_avg_ms": metrics["latency_ms"]["warm_avg_ms"],
+        "warm_median_ms": metrics["latency_ms"]["warm_median_ms"],
+        "warm_p95_ms": metrics["latency_ms"]["warm_p95_ms"],
+    }
+
+
+def _rank_key(row: dict) -> tuple[float, float, float]:
+    """Preserve the existing balanced-score ranking and tie-breakers."""
+    score = (
+        0.40 * row["top1_accuracy"]
+        + 0.25 * row["mrr"]
+        + 0.25 * row["decision_accuracy"]
+        + 0.10 * row["unsupported_rejection_rate"]
     )
-    args = parser.parse_args()
+    return (round(score, 6), -row["incorrect_rate_among_accepted"], 1.0 if row["model"] == "hybrid" else 0.0)
 
-    config = load_config()
-    dev_queries = load_evaluation_queries(config.dev_queries_path)
-    test_queries = load_evaluation_queries(config.test_queries_path)
 
-    assistant = HelpdeskAssistant(config=config, enable_semantic=True)
-    sem_ready = bool(assistant.semantic and assistant.semantic.is_available)
-    if not sem_ready:
-        err = assistant.semantic.load_error if assistant.semantic else "unavailable"
-        print(f"WARNING: Semantic model unavailable ({err}).")
+def _select_default_model(dev_comparison_rows: list[dict]) -> str:
+    """Select a strategy only from development-split comparison results."""
+    return max(dev_comparison_rows, key=_rank_key)["model"]
 
-    # 1. Tune hybrid weights on dev split (if semantic ready)
+
+def _tune_and_select_on_dev(assistant, dev_queries, strategies: list[str], sem_ready: bool):
+    """Tune configuration and select the default using development queries only."""
     tuning_info: dict = {}
     if sem_ready:
         best_lw, best_sw, sweep = tune_hybrid_weights_on_dev(assistant, dev_queries)
@@ -142,8 +161,6 @@ def main() -> int:
         }
         print(f"Dev-tuned hybrid weights: lexical={best_lw}, semantic={best_sw}")
 
-    # 2. Tune thresholds independently for each strategy on dev split
-    strategies = ["tfidf", "semantic", "hybrid"] if sem_ready else ["tfidf"]
     tuned_thresholds: dict[str, ThresholdConfig] = {}
     for strat in strategies:
         best_t, best_obj = tune_thresholds_on_dev(assistant, dev_queries, strat)
@@ -160,7 +177,42 @@ def main() -> int:
             f"ambiguous>={best_t.ambiguous_min_score}, margin>={best_t.min_margin} (obj={best_obj})"
         )
 
-    # 3. Evaluate all strategies on held-out test split
+    dev_comparison_rows = []
+    for strat in strategies:
+        _, metrics = evaluate_strategy(assistant, dev_queries, strategy=strat)
+        dev_comparison_rows.append(_comparison_row(strat, metrics))
+    selected_model = _select_default_model(dev_comparison_rows)
+    return tuning_info, tuned_thresholds, dev_comparison_rows, selected_model
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Evaluate CampusAssist AI retrieval models.")
+    parser.add_argument(
+        "--apply-tuned-config",
+        action="store_true",
+        help="Write dev-tuned weights/thresholds and evidence-selected default strategy to config/settings.json.",
+    )
+    args = parser.parse_args()
+
+    config = load_config()
+    dev_queries = load_evaluation_queries(config.dev_queries_path)
+
+    assistant = HelpdeskAssistant(config=config, enable_semantic=True)
+    sem_ready = bool(assistant.semantic and assistant.semantic.is_available)
+    if not sem_ready:
+        err = assistant.semantic.load_error if assistant.semantic else "unavailable"
+        print(f"WARNING: Semantic model unavailable ({err}).")
+
+    # Tune weights and thresholds, then select the default using dev only.
+    strategies = ["tfidf", "semantic", "hybrid"] if sem_ready else ["tfidf"]
+    tuning_info, tuned_thresholds, dev_comparison_rows, selected_model = _tune_and_select_on_dev(
+        assistant, dev_queries, strategies, sem_ready
+    )
+    print(f"Development-selected default model: {selected_model}")
+
+    # 4. Load held-out test data only after the model selection is frozen.
+    test_queries = load_evaluation_queries(config.test_queries_path)
+
+    # Evaluate all strategies on held-out test split for final reporting.
     test_results: dict[str, dict] = {}
     all_predictions: dict[str, list] = {}
     comparison_rows: list[dict] = []
@@ -169,40 +221,7 @@ def main() -> int:
         preds, metrics = evaluate_strategy(assistant, test_queries, strategy=strat)
         test_results[strat] = metrics
         all_predictions[strat] = preds
-        comparison_rows.append(
-            {
-                "model": strat,
-                "top1_accuracy": metrics["retrieval"]["top1_accuracy"],
-                "top3_accuracy": metrics["retrieval"]["top3_accuracy"],
-                "mrr": metrics["retrieval"]["mrr"],
-                "category_accuracy": metrics["retrieval"]["category_accuracy"],
-                "decision_accuracy": metrics["confidence_and_fallback"]["decision_accuracy"],
-                "answerable_acceptance_rate": metrics["confidence_and_fallback"]["answerable_acceptance_rate"],
-                "unsupported_rejection_rate": metrics["confidence_and_fallback"]["unsupported_rejection_rate"],
-                "unsupported_false_acceptance_rate": metrics["confidence_and_fallback"]["unsupported_false_acceptance_rate"],
-                "unsupported_f1": metrics["confidence_and_fallback"]["unsupported_f1"],
-                "incorrect_rate_among_accepted": metrics["confidence_and_fallback"]["incorrect_answer_rate_among_accepted"],
-                "ambiguous_detection_rate": metrics["confidence_and_fallback"]["ambiguous_detection_rate"],
-                "warm_avg_ms": metrics["latency_ms"]["warm_avg_ms"],
-                "warm_median_ms": metrics["latency_ms"]["warm_median_ms"],
-                "warm_p95_ms": metrics["latency_ms"]["warm_p95_ms"],
-            }
-        )
-
-    # 4. Select best default model based on actual held-out evidence
-    # Primary criterion: balanced Top-1 accuracy, MRR, and decision accuracy (tie-break: lower incorrect acceptance, then hybrid/semantic)
-    def _rank_key(row: dict) -> tuple[float, float, float]:
-        score = (
-            0.40 * row["top1_accuracy"]
-            + 0.25 * row["mrr"]
-            + 0.25 * row["decision_accuracy"]
-            + 0.10 * row["unsupported_rejection_rate"]
-        )
-        return (round(score, 6), -row["incorrect_rate_among_accepted"], 1.0 if row["model"] == "hybrid" else 0.0)
-
-    best_row = max(comparison_rows, key=_rank_key)
-    selected_model = best_row["model"]
-    print(f"Evidence-selected default model: {selected_model}")
+        comparison_rows.append(_comparison_row(strat, metrics))
 
     # Optional: persist tuned config back to config/settings.json
     if args.apply_tuned_config:
@@ -263,6 +282,8 @@ def main() -> int:
             "semantic_available": sem_ready,
         },
         "dev_tuning": tuning_info,
+        "development_model_comparison": dev_comparison_rows,
+        "selected_model_source": "development",
         "selected_default_model": selected_model,
         "model_comparison": comparison_rows,
         "models": test_results,
